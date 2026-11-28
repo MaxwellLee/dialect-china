@@ -1,0 +1,68 @@
+{
+  "voice": {
+    "female": 511,
+    "male": 1173,
+    "unknown": 2362,
+    "mixed": 32
+  },
+  "languageStatus": {
+    "verified": 1476,
+    "mandarin": 3,
+    "pending": 48,
+    "supported": 2551
+  },
+  "qualityStatus": {
+    "gain-adjusted": 367,
+    "review-flagged": 498,
+    "measured": 3197,
+    "noise-reduced": 16
+  },
+  "records": 4100,
+  "audio": 4078,
+  "guides": 1600,
+  "processed": 383,
+  "families": {
+    "汉藏语系": 1170,
+    "阿尔泰语系": 10,
+    "南岛语系": 12,
+    "南亚语系": 20,
+    "印欧语系": 9
+  },
+  "groups": {
+    "官话": 362,
+    "晋语": 61,
+    "吴语": 273,
+    "闽语": 136,
+    "客家话": 122,
+    "粤语": 93,
+    "湘语": 40,
+    "赣语": 26,
+    "徽语": 15,
+    "平话": 15
+  },
+  "languageAudio": {
+    "汉藏语系": 1524,
+    "阿尔泰语系": 94,
+    "南岛语系": 12,
+    "南亚语系": 20,
+    "印欧语系": 9
+  },
+  "dialectAudio": {
+    "官话": 478,
+    "晋语": 77,
+    "吴语": 305,
+    "闽语": 169,
+    "客家话": 147,
+    "粤语": 135,
+    "湘语": 40,
+    "赣语": 26,
+    "徽语": 15,
+    "平话": 22
+  },
+  "guideVoices": {
+    "female": 468,
+    "male": 1132
+  },
+  "regions": 278,
+  "bothVoices": 92
+}
