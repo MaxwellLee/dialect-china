@@ -1,0 +1,74 @@
+[
+  {
+    "id": "guilin-candidate-01",
+    "text": "小时候咧，喜欢在漓江边游泳",
+    "meaning": "小时候呢，喜欢在漓江边游泳",
+    "audio": "assets/audio/guilin_candidates_20261110_V0.9/guilin-candidate-01.mp3",
+    "duration": 6.96,
+    "sourceStart": 0,
+    "sourceEnd": 6.96,
+    "kind": "candidate",
+    "nativeReviewed": false,
+    "note": ""
+  },
+  {
+    "id": "guilin-candidate-02",
+    "text": "那个时候咧，游泳一般有三个地方",
+    "meaning": "那个时候游泳一般有三个地方",
+    "audio": "assets/audio/guilin_candidates_20261110_V0.9/guilin-candidate-02.mp3",
+    "duration": 4.59,
+    "sourceStart": 6.96,
+    "sourceEnd": 11.55,
+    "kind": "candidate",
+    "nativeReviewed": false,
+    "note": ""
+  },
+  {
+    "id": "guilin-candidate-04",
+    "text": "一般最长克哩地方咧，就是伏波山",
+    "meaning": "一般最常去的地方，就是伏波山",
+    "audio": "assets/audio/guilin_candidates_20261110_V0.9/guilin-candidate-04.mp3",
+    "duration": 6.78,
+    "sourceStart": 17.98,
+    "sourceEnd": 24.76,
+    "kind": "candidate",
+    "nativeReviewed": false,
+    "note": "根据原站普通话栏释义整理；最长疑为最常，未听审，不静默修改原转写"
+  },
+  {
+    "id": "guilin-candidate-05",
+    "text": "伏波山那凯不仅可以游泳还可以跳水，跳水分为三个地方。第一个地方就是“馒头”。",
+    "meaning": "伏波山那里不仅可以游泳还可以跳水，跳水分为三个地方。第一个地方就是“馒头”。",
+    "audio": "assets/audio/guilin_candidates_20261110_V0.9/guilin-candidate-05.mp3",
+    "duration": 6.76,
+    "sourceStart": 24.76,
+    "sourceEnd": 31.52,
+    "kind": "candidate",
+    "nativeReviewed": false,
+    "note": ""
+  },
+  {
+    "id": "guilin-candidate-08",
+    "text": "鹰嘴大概有三米多高，胆子大点的小吧爷咧就从上面跳。",
+    "meaning": "鹰嘴大概有三米多高，胆子大点的小孩子就从上面跳。",
+    "audio": "assets/audio/guilin_candidates_20261110_V0.9/guilin-candidate-08.mp3",
+    "duration": 7.22,
+    "sourceStart": 46.63,
+    "sourceEnd": 53.85,
+    "kind": "candidate",
+    "nativeReviewed": false,
+    "note": ""
+  },
+  {
+    "id": "guilin-candidate-10",
+    "text": "从这上面跳下来哩人咧就可以称之为“英雄”了。",
+    "meaning": "从这上面跳下来的人就可以称之为“英雄”了。",
+    "audio": "assets/audio/guilin_candidates_20261110_V0.9/guilin-candidate-10.mp3",
+    "duration": 7.24,
+    "sourceStart": 61.35,
+    "sourceEnd": 68.59,
+    "kind": "candidate",
+    "nativeReviewed": false,
+    "note": ""
+  }
+]

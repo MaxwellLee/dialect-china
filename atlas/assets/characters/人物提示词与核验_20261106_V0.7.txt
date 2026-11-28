@@ -1,0 +1,25 @@
+V0.7 角色生成记录 / 2026-11-06
+
+工具：内置 image_gen；未调用 CLI 或外部付费 API。
+每张 PNG 为 1536×1024 RGBA，3 列 × 1 行，每帧 512×1024。CSS 单帧宽高比 0.5，background-size:300% 100%。三帧依次为待机、开口说话、圆口说话；背景 alpha 抽查确认为透明。
+形象均为虚构成年人，不是录音者肖像。人物完成不代表男女声音已齐备。
+
+共同提示词：
+Use case: stylized-concept. Asset type: transparent web-game character animation sprite sheet. Input image is a STYLE REFERENCE and sprite-layout reference, not a real person's likeness. Create a new fictional adult Chinese character, matching its finely inked colorful pop-comic illustration, halftone print dots, patterned clothing, natural adult proportions and clean bold outlines. Use a TRUE TRANSPARENT alpha background, no colored backdrop, no checkerboard, no shadows around cutout.
+Output landscape 1536x1024. EXACTLY THREE equally wide columns in one horizontal row, each cell 512x1024, each with full body from hat/hair to soles. Within every cell, feet land on the SAME baseline near y=985, head near y=50, body at the SAME scale and x-center. No cropping, no panel frames, no text, no extra figures. The same character repeated in all three frames: left mouth closed, arms relaxed idle; center smiling mouth open speaking, one open hand gesturing; right rounded O mouth speaking, one index finger lightly raised. Head, torso and feet must remain aligned across frames for animation; only mouth and forearms gesture. Clothing fabric texture, stitching, print and accessories are detailed, not flat solid-color fills. Keep arms inside their own cell. Do not draw flags, brands, regional caricatures, speech bubbles or captions.
+
+harbin_female_20261106_V0.7.png
+风格参考：harbin_20261105_V0.4.png
+附加提示词：
+Character: a friendly fictional Harbin woman about 28, dark braided hair peeking from a teal cable-knit bobble hat. Warm mustard-yellow quilted winter coat with elaborate seams and textured fur-trim hood, red-and-cream jacquard scarf, dark indigo jeans, brown lace-up winter boots. Everyday modern city winter clothes. Her face is feminine and distinct from the male reference.
+
+guilin_male_20261106_V0.7.png
+风格参考：guilin_20261105_V0.4.png
+附加提示词：
+Character: a friendly fictional Guilin man about 28 with short slightly wavy black hair. Cream short-sleeved camp-collar shirt printed with fine green foliage and orange flowers, green tailored knee-length shorts, red flip-flops with clearly drawn soles and toes, small woven crossbody bag. Modern individual summer outfit, not an ethnic costume or a claim that all Guilin people dress this way. Masculine adult face distinct from the female reference.
+
+jingzhou_female_20261106_V0.7.png
+风格参考：jingzhou_20261105_V0.4.png
+附加提示词：
+Character: a friendly fictional Jingzhou woman about 28 with shoulder-length wavy black hair. Red-and-blue plaid overshirt with rolled sleeves, cream T-shirt, olive high-waisted cargo trousers, detailed green-and-cream canvas sneakers, cream canvas shoulder bag embroidered with a small red abstract botanical motif. Everyday modern city clothes, no historical/ethnic costume. Feminine adult face distinct from the male reference.
+

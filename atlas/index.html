@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f2f0e7"><meta name="description" content="点击地图人物，试听各地的真人方言。"><title>方言中国</title><link rel="icon" href="assets/logo_20261105_V0.4.png"><link rel="stylesheet" href="audition_20261110_V0.9.css"><link rel="stylesheet" href="national-library.css?v=20261128-area12"><link rel="stylesheet" href="regional-map.css?v=12"></head>
+<body data-mode="explore"><a class="skip-link" href="#sound-panel">跳到方言内容</a><main>
+<section class="world" aria-label="中国方言山川地图">
+ <header class="brand voice-brand">
+  <img src="assets/logo_20261105_V0.4.png" alt="">
+  <h1><img src="assets/voice-wordmark.webp" alt="方言中国" width="780" height="247"></h1>
+ </header>
+ <div class="atlas-toolbar" role="group" aria-label="地图工具">
+  <button id="home" title="定位到全国全景" aria-label="定位到全国全景">⌖</button><button id="zoom-in" title="放大" aria-label="放大">＋</button><button id="zoom-out" title="缩小" aria-label="缩小">−</button><button id="about" title="使用说明" aria-label="使用说明">?</button>
+  <div class="atlas-search"><button id="search-toggle" aria-expanded="false" aria-controls="search-panel" title="搜索地区或方言" aria-label="搜索地区或方言"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></button>
+   <div id="search-panel" hidden><input id="city-search" type="search" placeholder="找地区、方言或民族语言" autocomplete="off" aria-label="搜索地区或语言" aria-controls="search-results" aria-expanded="false"><div id="search-results" hidden></div></div>
+  </div>
+ </div>
+ <div id="voice-refinements"></div><section id="language-filters" aria-label="语言筛选"></section>
+ <div id="map-stage" tabindex="0" aria-label="平面地图。鼠标拖动平移，滚轮或双指缩放；也可使用方向键、加减键和 Home 键。"><div id="map-canvas"></div><div id="city-markers"></div></div>
+ <div id="map-loading" role="status">正在展开山川…</div>
+<div id="cast-picker" hidden></div></section>
+<aside id="sound-panel" class="sound-panel" aria-label="城市声音">
+ <div id="filter-empty" role="status" hidden><h2>暂无匹配的向导</h2><p id="empty-scope-note"></p><button id="scope-library" class="outline-button">试听已核语种原声</button> <button id="clear-filters" class="outline-button">清除筛选</button></div>
+ <div class="city-heading"><div><span id="city-region"></span><h2 id="city-name"></h2></div><button id="intro" class="outline-button" aria-label="详细方言介绍">↗</button></div>
+ <div id="area-categories" role="group" aria-label="选择语音类别"></div>
+ <div class="voice-switch" role="group" aria-label="选择播放范围"><button data-gender="male" aria-pressed="false">男生</button><button data-gender="female" aria-pressed="false">女生</button><button id="region-voice" aria-pressed="false">地区原声</button><span id="library-count"></span><button id="database">原声资料库</button></div>
+ <button id="big-character" class="character-stage" aria-label="点击人物播放下一句"><span class="stage-sun" aria-hidden="true"></span><span id="large-sprite" class="sprite"></span><span class="comic-bubble" id="character-bubble"></span><span class="character-floor" aria-hidden="true"></span><span class="tap-label">点我，换一句 <b>↗</b></span></button>
+ <div class="player-strip"><div class="player-status"><span class="sound-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span id="play-status" role="status" aria-live="polite">选一句，听听看</span></div><button id="pause" aria-label="暂停声音" disabled>Ⅱ</button></div>
+ <div class="seek-row"><span id="elapsed">0:00</span><input id="seek" type="range" min="0" max="1" step="0.1" value="0" aria-label="音频播放进度" disabled><span id="duration">0:00</span></div>
+ <p id="audio-disclosure" class="audio-disclosure"></p>
+ <div id="content" aria-label="声音列表"></div><footer class="panel-footer"><button id="dialect-intro">认识这门方言 ↗</button><button id="sources">声音来源</button></footer>
+</aside></main><audio id="voice" preload="metadata"></audio><dialog id="dialog" aria-labelledby="dialog-title"><button id="close-dialog" aria-label="关闭">×</button><div id="dialog-body"></div></dialog><div id="toast" role="status" aria-live="polite"></div><script type="module" src="audition_20261110_V0.9.js?v=20261128-area12"></script></body></html>

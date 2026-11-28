@@ -1,0 +1,31 @@
+.voice-brand{gap:0}
+.voice-brand>img{transform:scaleX(-1) rotate(-8deg)}
+.voice-brand h1{line-height:1;margin:0 0 0 .025em;transform:translateY(.14em)}
+.voice-brand h1 img{display:block;width:4.48em;height:auto;transform:none}
+#search-results{max-height:min(50vh,390px);overflow:auto}
+#database{font-weight:700;color:#294c3d}
+.library-dialog{width:min(720px,94vw);max-width:94vw}
+.db-controls,.db-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.db-controls input,.db-controls select{font:inherit;padding:8px 10px;color:inherit;background:#fffaf0;border:1px solid #849282;border-radius:6px}
+.db-controls input{flex:1 1 180px;min-width:0}
+.db-entry{border-top:1px solid #c5cabe;padding:12px 0;overflow-wrap:anywhere}
+.db-entry>div,.db-entry>p,.db-entry>small{font-size:14px;line-height:1.55}
+.db-entry>strong{display:block;font-size:17px;margin:4px 0}
+.db-entry>p{margin:4px 0}.db-entry>small{display:block;color:#546259}
+.db-actions{margin-top:8px}.db-actions button,#db-more{background:#f7efd3;border:1px solid #849282;border-radius:6px;padding:6px 12px;cursor:pointer}
+.db-actions a,.db-controls a{color:#355b48}
+#db-areas{margin-top:12px}#db-areas summary{cursor:pointer;font-size:14px}
+#db-area-list{max-height:210px;overflow:auto;margin-top:6px;display:flex;flex-wrap:wrap;gap:5px}
+#db-area-list button{font-size:13px;padding:5px 8px;border:1px solid #adbaab;border-radius:5px;background:#f6f1e6}
+.db-feature{margin:6px 0 12px;line-height:1.55}.db-feature a{color:#355b48}
+.db-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 8px}
+.db-tabs button,.region-listen{font:inherit;font-size:14px;padding:6px 10px;border:1px solid #859486;border-radius:5px;background:#faf6e9;color:#25392f;cursor:pointer}
+.db-tabs button[aria-pressed=true]{background:#294d3f;color:#fffbee;border-color:#294d3f}
+.db-playback{position:sticky;top:0;z-index:1;background:#faf6e9;padding:8px;border:1px solid #abb5a6;border-radius:7px}
+.db-playback strong{display:block;font-size:14px;margin-bottom:3px;overflow-wrap:anywhere}
+.db-playback audio{display:block;width:100%;height:36px}
+.region-listen{margin:3px 0 8px}
+.db-controls select{max-width:100%;min-width:0}
+.db-origin{font-size:14px;cursor:pointer}
+.db-details summary{font-size:13px;color:#465a4e;cursor:pointer}
+.db-details small{display:block;margin:3px 0;color:#546259}

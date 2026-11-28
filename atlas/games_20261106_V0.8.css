@@ -1,0 +1,12 @@
+@import url('./games_20261106_V0.7.css');
+/* Each row stays centered, including a partly filled last row on small screens. */
+#actor-strip{justify-content:center;flex-wrap:wrap;align-content:center;overflow-x:hidden;row-gap:24px}
+.city-marker .marker-person{transition:transform 280ms cubic-bezier(.22,1,.36,1),filter 180ms ease;will-change:transform}
+.city-marker:focus-visible{z-index:100000!important}
+.city-marker:focus-visible .marker-person{transform:scale(1.2)}
+@media(hover:hover) and (pointer:fine){.city-marker:hover{z-index:100000!important}.city-marker:hover .marker-person{transform:scale(1.22)}}
+#large-sprite{width:calc(var(--portrait-height,229px)*var(--portrait-ratio,1))!important}
+@media(min-width:1600px){#large-sprite{--portrait-height:260px}}
+@media(max-width:1100px){#large-sprite{--portrait-height:220px}}
+@media(max-width:760px){#large-sprite{--portrait-height:262px}#actor-strip{padding-inline:10px;gap:22px 10px}.actor-card{flex-basis:135px}body[data-mode=theatre] .world{height:425px}}
+@media(prefers-reduced-motion:reduce){.city-marker .marker-person{transition:none}}

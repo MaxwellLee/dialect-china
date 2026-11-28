@@ -1,0 +1,7454 @@
+{
+ "三明": {
+  "lon": 117.634026,
+  "lat": 26.266889,
+  "province": "福建省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L10644",
+  "male": [
+   117.557452,
+   26.266889
+  ],
+  "female": [
+   117.7106,
+   26.266889
+  ],
+  "sourceCenter": [
+   117.634026,
+   26.266889
+  ],
+  "place": "福建省 / 三明市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "上海": {
+  "lon": 121.469129,
+  "lat": 31.232454,
+  "province": "上海市",
+  "representative": true,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L7161",
+  "male": [
+   121.439787,
+   31.232454
+  ],
+  "female": [
+   121.498471,
+   31.232454
+  ],
+  "sourceCenter": [
+   121.469129,
+   31.232454
+  ],
+  "place": "上海市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "上海·奉贤": {
+  "lon": 121.469435,
+  "lat": 30.920508,
+  "province": "上海市",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L7292",
+  "male": [
+   121.440189,
+   30.920508
+  ],
+  "female": [
+   121.498681,
+   30.920508
+  ],
+  "sourceCenter": [
+   121.469435,
+   30.920508
+  ],
+  "place": "上海市 / 奉贤区",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "上海·崇明": {
+  "lon": 121.392978,
+  "lat": 31.625606,
+  "province": "上海市",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L7301",
+  "male": [
+   121.363512,
+   31.625606
+  ],
+  "female": [
+   121.422444,
+   31.625606
+  ],
+  "sourceCenter": [
+   121.392978,
+   31.625606
+  ],
+  "place": "上海市 / 崇明区",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "上海·金山": {
+  "lon": 121.337252,
+  "lat": 30.744949,
+  "province": "上海市",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L7265",
+  "male": [
+   121.308059,
+   30.744949
+  ],
+  "female": [
+   121.366445,
+   30.744949
+  ],
+  "sourceCenter": [
+   121.337252,
+   30.744949
+  ],
+  "place": "上海市 / 金山区",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "上饶": {
+  "lon": 117.938092,
+  "lat": 28.458544,
+  "province": "江西省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L12163",
+  "male": [
+   117.859987,
+   28.458544
+  ],
+  "female": [
+   118.016197,
+   28.458544
+  ],
+  "sourceCenter": [
+   117.938092,
+   28.458544
+  ],
+  "place": "江西省 / 上饶市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "东莞": {
+  "lon": 113.746688,
+  "lat": 23.023737,
+  "province": "广东省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L18816",
+  "male": [
+   113.719427,
+   23.023737
+  ],
+  "female": [
+   113.773949,
+   23.023737
+  ],
+  "sourceCenter": [
+   113.746688,
+   23.023737
+  ],
+  "place": "广东省 / 东莞市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "临县": {
+  "lon": 110.986688,
+  "lat": 37.950439,
+  "province": "山西省",
+  "representative": false,
+  "displayNote": "原档明确地区，地图按行政中心标示。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L3040",
+  "male": [
+   110.930867,
+   37.950439
+  ],
+  "female": [
+   111.042509,
+   37.950439
+  ],
+  "sourceCenter": [
+   110.986688,
+   37.950439
+  ],
+  "place": "山西省 / 吕梁市 / 临县",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "临武县": {
+  "lon": 112.558694,
+  "lat": 25.279453,
+  "province": "湖南省",
+  "representative": false,
+  "displayNote": "原档明确地区，地图按行政中心标示。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L17229",
+  "male": [
+   112.510015,
+   25.279453
+  ],
+  "female": [
+   112.607373,
+   25.279453
+  ],
+  "sourceCenter": [
+   112.558694,
+   25.279453
+  ],
+  "place": "湖南省 / 郴州市 / 临武县",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "临汾": {
+  "lon": 111.513073,
+  "lat": 36.088687,
+  "province": "山西省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L2835",
+  "male": [
+   111.4281,
+   36.088687
+  ],
+  "female": [
+   111.598046,
+   36.088687
+  ],
+  "sourceCenter": [
+   111.513073,
+   36.088687
+  ],
+  "place": "山西省 / 临汾市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "临沂": {
+  "lon": 118.350719,
+  "lat": 35.104173,
+  "province": "山东省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L13215",
+  "male": [
+   118.266785,
+   35.104173
+  ],
+  "female": [
+   118.434653,
+   35.104173
+  ],
+  "sourceCenter": [
+   118.350719,
+   35.104173
+  ],
+  "place": "山东省 / 临沂市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "丹东": {
+  "lon": 124.335588,
+  "lat": 40.008187,
+  "province": "辽宁省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。 原驻地紧靠底图边界，脚底就近留出岸线显示余量。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L4650",
+  "male": [
+   124.329952,
+   40.002021
+  ],
+  "female": [
+   124.341224,
+   40.014353
+  ],
+  "sourceCenter": [
+   124.34866,
+   39.99911
+  ],
+  "place": "辽宁省 / 丹东市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "丽水": {
+  "lon": 119.918844,
+  "lat": 28.471102,
+  "province": "浙江省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L9169",
+  "male": [
+   119.84073,
+   28.471102
+  ],
+  "female": [
+   119.996958,
+   28.471102
+  ],
+  "sourceCenter": [
+   119.918844,
+   28.471102
+  ],
+  "place": "浙江省 / 丽水市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "乌鲁木齐": {
+  "lon": 87.613977,
+  "lat": 43.824173,
+  "province": "新疆维吾尔自治区",
+  "representative": true,
+  "displayNote": "以乌鲁木齐市中心展示新疆汉语。仅标注到新疆的录音仍保留自治区级来源范围。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L28435",
+  "male": [
+   87.5188,
+   43.824173
+  ],
+  "female": [
+   87.709154,
+   43.824173
+  ],
+  "sourceCenter": [
+   87.613977,
+   43.824173
+  ],
+  "place": "新疆维吾尔自治区 / 乌鲁木齐市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "乐山": {
+  "lon": 103.763875,
+  "lat": 29.555029,
+  "province": "四川省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L21491",
+  "male": [
+   103.684937,
+   29.555029
+  ],
+  "female": [
+   103.842813,
+   29.555029
+  ],
+  "sourceCenter": [
+   103.763875,
+   29.555029
+  ],
+  "place": "四川省 / 乐山市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "九江": {
+  "lon": 115.948609,
+  "lat": 29.663851,
+  "province": "江西省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L11456",
+  "male": [
+   115.869586,
+   29.663851
+  ],
+  "female": [
+   116.027632,
+   29.663851
+  ],
+  "sourceCenter": [
+   115.948609,
+   29.663851
+  ],
+  "place": "江西省 / 九江市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "云县·忙怀": {
+  "lon": 100.470656,
+  "lat": 24.5413,
+  "province": "云南省",
+  "representative": false,
+  "displayNote": "邦六村现场采录。乡名按现行行政区划写作“忙怀”，田野档案用字为“芒怀”。 原驻地紧靠底图边界，脚底就近留出岸线显示余量。",
+  "source": "https://sites.google.com/site/msealangs/audio-recordings/geo-coordinates",
+  "male": [
+   100.443075,
+   24.5413
+  ],
+  "female": [
+   100.498237,
+   24.5413
+  ],
+  "sourceCenter": [
+   100.4706563,
+   24.5412999
+  ],
+  "place": "云南省云县忙怀彝族布朗族乡邦六村",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "云浮": {
+  "lon": 112.039216,
+  "lat": 22.917832,
+  "province": "广东省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L18928",
+  "male": [
+   111.964664,
+   22.917832
+  ],
+  "female": [
+   112.113768,
+   22.917832
+  ],
+  "sourceCenter": [
+   112.039216,
+   22.917832
+  ],
+  "place": "广东省 / 云浮市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "代县": {
+  "lon": 112.95353,
+  "lat": 39.066099,
+  "province": "山西省",
+  "representative": false,
+  "displayNote": "原档明确地区，地图按行政中心标示。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L2730",
+  "male": [
+   112.896837,
+   39.066099
+  ],
+  "female": [
+   113.010223,
+   39.066099
+  ],
+  "sourceCenter": [
+   112.95353,
+   39.066099
+  ],
+  "place": "山西省 / 忻州市 / 代县",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "佛山": {
+  "lon": 113.116099,
+  "lat": 23.023899,
+  "province": "广东省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L18074",
+  "male": [
+   113.041489,
+   23.023899
+  ],
+  "female": [
+   113.190709,
+   23.023899
+  ],
+  "sourceCenter": [
+   113.116099,
+   23.023899
+  ],
+  "place": "广东省 / 佛山市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "保定": {
+  "lon": 115.458184,
+  "lat": 38.873561,
+  "province": "河北省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L1084",
+  "male": [
+   115.369984,
+   38.873561
+  ],
+  "female": [
+   115.546384,
+   38.873561
+  ],
+  "sourceCenter": [
+   115.458184,
+   38.873561
+  ],
+  "place": "河北省 / 保定市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "信阳": {
+  "lon": 114.085169,
+  "lat": 32.150572,
+  "province": "河南省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L14992",
+  "male": [
+   114.004065,
+   32.150572
+  ],
+  "female": [
+   114.166273,
+   32.150572
+  ],
+  "sourceCenter": [
+   114.085169,
+   32.150572
+  ],
+  "place": "河南省 / 信阳市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "全南县": {
+  "lon": 114.525388,
+  "lat": 24.7453,
+  "province": "江西省",
+  "representative": false,
+  "displayNote": "原档明确地区，地图按行政中心标示。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L11737",
+  "male": [
+   114.47692,
+   24.7453
+  ],
+  "female": [
+   114.573856,
+   24.7453
+  ],
+  "sourceCenter": [
+   114.525388,
+   24.7453
+  ],
+  "place": "江西省 / 赣州市 / 全南县",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "六安": {
+  "lon": 116.51463,
+  "lat": 31.737943,
+  "province": "安徽省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L10142",
+  "male": [
+   116.433889,
+   31.737943
+  ],
+  "female": [
+   116.595371,
+   31.737943
+  ],
+  "sourceCenter": [
+   116.51463,
+   31.737943
+  ],
+  "place": "安徽省 / 六安市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "兰州": {
+  "lon": 103.83182,
+  "lat": 36.061121,
+  "province": "甘肃省",
+  "representative": true,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L26739",
+  "male": [
+   103.746877,
+   36.061121
+  ],
+  "female": [
+   103.916763,
+   36.061121
+  ],
+  "sourceCenter": [
+   103.83182,
+   36.061121
+  ],
+  "place": "甘肃省 / 兰州市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "凯里": {
+  "lon": 107.977289,
+  "lat": 26.56975,
+  "province": "贵州省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L23273",
+  "male": [
+   107.928074,
+   26.56975
+  ],
+  "female": [
+   108.026504,
+   26.56975
+  ],
+  "sourceCenter": [
+   107.977289,
+   26.56975
+  ],
+  "place": "贵州省 / 黔东南苗族侗族自治州 / 凯里市",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "北京": {
+  "lon": 116.401144,
+  "lat": 39.902775,
+  "province": "北京市",
+  "representative": true,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L3",
+  "male": [
+   116.311633,
+   39.902775
+  ],
+  "female": [
+   116.490655,
+   39.902775
+  ],
+  "sourceCenter": [
+   116.401144,
+   39.902775
+  ],
+  "place": "北京市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "北京·通州": {
+  "lon": 116.723175,
+  "lat": 39.91519,
+  "province": "北京市",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L80",
+  "male": [
+   116.685807,
+   39.89114
+  ],
+  "female": [
+   116.760543,
+   39.93924
+  ],
+  "sourceCenter": [
+   116.723175,
+   39.91519
+  ],
+  "place": "北京市 / 通州区",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "北海": {
+  "lon": 109.114462,
+  "lat": 21.479389,
+  "province": "广西壮族自治区",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。 原驻地紧靠底图边界，脚底就近留出岸线显示余量。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L19453",
+  "male": [
+   109.092045,
+   21.474955
+  ],
+  "female": [
+   109.136879,
+   21.483823
+  ],
+  "sourceCenter": [
+   109.115954,
+   21.48369
+  ],
+  "place": "广西壮族自治区 / 北海市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "十堰": {
+  "lon": 110.793597,
+  "lat": 32.631239,
+  "province": "湖北省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L15508",
+  "male": [
+   110.71206,
+   32.631239
+  ],
+  "female": [
+   110.875134,
+   32.631239
+  ],
+  "sourceCenter": [
+   110.793597,
+   32.631239
+  ],
+  "place": "湖北省 / 十堰市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "南京": {
+  "lon": 118.791431,
+  "lat": 32.061412,
+  "province": "江苏省",
+  "representative": true,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L7321",
+  "male": [
+   118.710406,
+   32.061412
+  ],
+  "female": [
+   118.872456,
+   32.061412
+  ],
+  "sourceCenter": [
+   118.791431,
+   32.061412
+  ],
+  "place": "江苏省 / 南京市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "南京·高淳": {
+  "lon": 118.887112,
+  "lat": 31.330875,
+  "province": "江苏省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L7416",
+  "male": [
+   118.83558,
+   31.330875
+  ],
+  "female": [
+   118.938644,
+   31.330875
+  ],
+  "sourceCenter": [
+   118.887112,
+   31.330875
+  ],
+  "place": "江苏省 / 南京市 / 高淳区",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "南充": {
+  "lon": 106.106544,
+  "lat": 30.839514,
+  "province": "四川省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L21601",
+  "male": [
+   106.026569,
+   30.839514
+  ],
+  "female": [
+   106.186519,
+   30.839514
+  ],
+  "sourceCenter": [
+   106.106544,
+   30.839514
+  ],
+  "place": "四川省 / 南充市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "南宁": {
+  "lon": 108.362341,
+  "lat": 22.820391,
+  "province": "广西壮族自治区",
+  "representative": true,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L18995",
+  "male": [
+   108.287843,
+   22.820391
+  ],
+  "female": [
+   108.436839,
+   22.820391
+  ],
+  "sourceCenter": [
+   108.362341,
+   22.820391
+  ],
+  "place": "广西壮族自治区 / 南宁市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "南宁·横州平马": {
+  "lon": 109.0389,
+  "lat": 22.7194,
+  "province": "广西壮族自治区",
+  "representative": false,
+  "displayNote": "依照乡音苑该录音标注的平马镇与地图点。",
+  "source": "https://phonemica.net/x/543746312bd553930782ab0a/0",
+  "male": [
+   109.0117,
+   22.7194
+  ],
+  "female": [
+   109.0661,
+   22.7194
+  ],
+  "sourceCenter": [
+   109.0389,
+   22.7194
+  ],
+  "place": "南宁市 / 横州市 / 平马镇",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "南平": {
+  "lon": 118.076131,
+  "lat": 27.385887,
+  "province": "福建省",
+  "representative": false,
+  "displayNote": "南平市行政中心已由延平区迁至建阳区，按现市级中心标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L10983",
+  "male": [
+   117.998797,
+   27.385887
+  ],
+  "female": [
+   118.153465,
+   27.385887
+  ],
+  "sourceCenter": [
+   118.076131,
+   27.385887
+  ],
+  "place": "福建省 / 南平市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "南昌": {
+  "lon": 115.85306,
+  "lat": 28.686296,
+  "province": "江西省",
+  "representative": true,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L11261",
+  "male": [
+   115.774786,
+   28.686296
+  ],
+  "female": [
+   115.931334,
+   28.686296
+  ],
+  "sourceCenter": [
+   115.85306,
+   28.686296
+  ],
+  "place": "江西省 / 南昌市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "南通": {
+  "lon": 120.890305,
+  "lat": 31.983438,
+  "province": "江苏省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L7763",
+  "male": [
+   120.860725,
+   31.983438
+  ],
+  "female": [
+   120.919885,
+   31.983438
+  ],
+  "sourceCenter": [
+   120.890305,
+   31.983438
+  ],
+  "place": "江苏省 / 南通市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "南阳": {
+  "lon": 112.579013,
+  "lat": 33.018176,
+  "province": "河南省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L14772",
+  "male": [
+   112.49712,
+   33.018176
+  ],
+  "female": [
+   112.660906,
+   33.018176
+  ],
+  "sourceCenter": [
+   112.579013,
+   33.018176
+  ],
+  "place": "河南省 / 南阳市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "博罗县": {
+  "lon": 114.284736,
+  "lat": 23.17522,
+  "province": "广东省",
+  "representative": false,
+  "displayNote": "原档明确地区，地图按行政中心标示。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L18458",
+  "male": [
+   114.236855,
+   23.17522
+  ],
+  "female": [
+   114.332617,
+   23.17522
+  ],
+  "sourceCenter": [
+   114.284736,
+   23.17522
+  ],
+  "place": "广东省 / 惠州市 / 博罗县",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "厦门": {
+  "lon": 118.098739,
+  "lat": 24.482277,
+  "province": "福建省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。 原驻地紧靠底图边界，脚底就近留出岸线显示余量。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L10523",
+  "male": [
+   118.093202,
+   24.466767
+  ],
+  "female": [
+   118.104276,
+   24.497787
+  ],
+  "sourceCenter": [
+   118.083933,
+   24.482277
+  ],
+  "place": "福建省 / 厦门市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "台中": {
+  "lon": 120.64691,
+  "lat": 24.161768,
+  "province": "台湾省",
+  "representative": false,
+  "displayNote": "台中地理资讯云平台直接公布市政府地标 WGS84 坐标，并与市政府门牌地理编码交叉核对。",
+  "source": "https://giscloud.taichung.gov.tw/md/mdread.cfm?qid=qa%5C%E5%B9%B3%E5%8F%B0%E5%9C%B0%E5%9C%96%E8%88%87%E5%9C%96%E8%B3%87%E5%9D%90%E6%A8%99%E7%B3%BB%E7%B5%B1%E8%AA%AA%E6%98%8E",
+  "male": [
+   120.619411,
+   24.161768
+  ],
+  "female": [
+   120.674409,
+   24.161768
+  ],
+  "sourceCenter": [
+   120.64691,
+   24.161768
+  ],
+  "place": "臺中市西屯區臺灣大道三段99號（市政府）",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "台北": {
+  "lon": 121.563784,
+  "lat": 25.037523,
+  "province": "台湾省",
+  "representative": true,
+  "displayNote": "以市政府门牌在 Esri 世界地址库取得 WGS84 点。",
+  "source": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&SingleLine=%E8%87%BA%E5%8C%97%E5%B8%82%E4%BF%A1%E7%BE%A9%E5%8D%80%E5%B8%82%E5%BA%9C%E8%B7%AF1%E8%99%9F&outFields=PlaceName%2CCity%2CRegion%2CAddr_type%2CPlace_addr&sourceCountry=TWN&outSR=4326&maxLocations=1",
+  "male": [
+   121.536092,
+   25.037523
+  ],
+  "female": [
+   121.591476,
+   25.037523
+  ],
+  "sourceCenter": [
+   121.563784,
+   25.037523
+  ],
+  "place": "臺北市信義區市府路1號（市政府）",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "台山·海宴": {
+  "lon": 112.554177,
+  "lat": 21.829106,
+  "province": "广东省",
+  "representative": false,
+  "displayNote": "按完整省、市、县区和镇名，定位到乡镇驻地。 原驻地紧靠底图边界，脚底就近留出岸线显示余量。",
+  "source": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=%E5%B9%BF%E4%B8%9C%E7%9C%81%E6%B1%9F%E9%97%A8%E5%B8%82%E5%8F%B0%E5%B1%B1%E5%B8%82%E6%B5%B7%E5%AE%B4%E9%95%87&sourceCountry=CHN&outFields=Match_addr%2CAddr_type&outSR=4326&maxLocations=3&f=json",
+  "male": [
+   112.527149,
+   21.829106
+  ],
+  "female": [
+   112.581205,
+   21.829106
+  ],
+  "sourceCenter": [
+   112.5541769,
+   21.829105901
+  ],
+  "place": "广东省江门市台山市海宴镇",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "台州": {
+  "lon": 121.416358,
+  "lat": 28.658662,
+  "province": "浙江省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L9077",
+  "male": [
+   121.387765,
+   28.658662
+  ],
+  "female": [
+   121.444951,
+   28.658662
+  ],
+  "sourceCenter": [
+   121.416358,
+   28.658662
+  ],
+  "place": "浙江省 / 台州市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "台州·温岭": {
+  "lon": 121.38103,
+  "lat": 28.375864,
+  "province": "浙江省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L9136",
+  "male": [
+   121.352514,
+   28.375864
+  ],
+  "female": [
+   121.409546,
+   28.375864
+  ],
+  "sourceCenter": [
+   121.38103,
+   28.375864
+  ],
+  "place": "浙江省 / 台州市 / 温岭市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "台湾": {
+  "lon": 120.97969,
+  "lat": 23.973837,
+  "province": "台湾省",
+  "representative": false,
+  "displayNote": "使用观光署公布的山麓地标代表台湾全岛的口音。具体录音地点待核。",
+  "source": "https://www.taiwan.net.tw/m1.aspx?id=644&sNo=0001114",
+  "male": [
+   120.952231,
+   23.973837
+  ],
+  "female": [
+   121.007149,
+   23.973837
+  ],
+  "sourceCenter": [
+   120.97969,
+   23.973837
+  ],
+  "place": "南投县埔里镇地理中心碑景点",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "合肥": {
+  "lon": 117.221781,
+  "lat": 31.822562,
+  "province": "安徽省",
+  "representative": true,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L9272",
+  "male": [
+   117.140966,
+   31.822562
+  ],
+  "female": [
+   117.302596,
+   31.822562
+  ],
+  "sourceCenter": [
+   117.221781,
+   31.822562
+  ],
+  "place": "安徽省 / 合肥市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "合肥·肥东": {
+  "lon": 117.472258,
+  "lat": 31.880537,
+  "province": "安徽省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L9322",
+  "male": [
+   117.420421,
+   31.880537
+  ],
+  "female": [
+   117.524095,
+   31.880537
+  ],
+  "sourceCenter": [
+   117.472258,
+   31.880537
+  ],
+  "place": "安徽省 / 合肥市 / 肥东县",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "吉安": {
+  "lon": 114.961928,
+  "lat": 27.094687,
+  "province": "江西省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L11824",
+  "male": [
+   114.884796,
+   27.094687
+  ],
+  "female": [
+   115.03906,
+   27.094687
+  ],
+  "sourceCenter": [
+   114.961928,
+   27.094687
+  ],
+  "place": "江西省 / 吉安市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "吕梁": {
+  "lon": 111.138172,
+  "lat": 37.51821,
+  "province": "山西省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L2999",
+  "male": [
+   111.051598,
+   37.51821
+  ],
+  "female": [
+   111.224746,
+   37.51821
+  ],
+  "sourceCenter": [
+   111.138172,
+   37.51821
+  ],
+  "place": "山西省 / 吕梁市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "周口": {
+  "lon": 114.695749,
+  "lat": 33.636208,
+  "province": "河南省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L15093",
+  "male": [
+   114.613273,
+   33.636208
+  ],
+  "female": [
+   114.778225,
+   33.636208
+  ],
+  "sourceCenter": [
+   114.695749,
+   33.636208
+  ],
+  "place": "河南省 / 周口市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "呼伦贝尔": {
+  "lon": 119.771128,
+  "lat": 49.164601,
+  "province": "内蒙古自治区",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L3654",
+  "male": [
+   119.666115,
+   49.164601
+  ],
+  "female": [
+   119.876141,
+   49.164601
+  ],
+  "sourceCenter": [
+   119.771128,
+   49.164601
+  ],
+  "place": "内蒙古自治区 / 呼伦贝尔市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "呼和浩特": {
+  "lon": 111.741898,
+  "lat": 40.840683,
+  "province": "内蒙古自治区",
+  "representative": true,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L3138",
+  "male": [
+   111.651132,
+   40.840683
+  ],
+  "female": [
+   111.832664,
+   40.840683
+  ],
+  "sourceCenter": [
+   111.741898,
+   40.840683
+  ],
+  "place": "内蒙古自治区 / 呼和浩特市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "和田": {
+  "lon": 79.91097,
+  "lat": 37.112595,
+  "province": "新疆维吾尔自治区",
+  "representative": true,
+  "displayNote": "采用和田市（县级市）行政中心。和田地区行政公署的旅游名录将和田夜市列在和田市人民西路，四段市区夜市录音挂接此市级代表点。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L29117",
+  "male": [
+   79.855773,
+   37.112595
+  ],
+  "female": [
+   79.966167,
+   37.112595
+  ],
+  "sourceCenter": [
+   79.91097,
+   37.112595
+  ],
+  "place": "新疆维吾尔自治区 / 和田地区 / 和田市",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "咸宁": {
+  "lon": 114.317203,
+  "lat": 29.843825,
+  "province": "湖北省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L16163",
+  "male": [
+   114.238038,
+   29.843825
+  ],
+  "female": [
+   114.396368,
+   29.843825
+  ],
+  "sourceCenter": [
+   114.317203,
+   29.843825
+  ],
+  "place": "湖北省 / 咸宁市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "咸阳": {
+  "lon": 108.704175,
+  "lat": 34.331345,
+  "province": "陕西省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L25949",
+  "male": [
+   108.621022,
+   34.331345
+  ],
+  "female": [
+   108.787328,
+   34.331345
+  ],
+  "sourceCenter": [
+   108.704175,
+   34.331345
+  ],
+  "place": "陕西省 / 咸阳市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "哈尔滨": {
+  "lon": 126.528987,
+  "lat": 45.800983,
+  "province": "黑龙江省",
+  "representative": true,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L5923",
+  "male": [
+   126.430491,
+   45.800983
+  ],
+  "female": [
+   126.627483,
+   45.800983
+  ],
+  "sourceCenter": [
+   126.528987,
+   45.800983
+  ],
+  "place": "黑龙江省 / 哈尔滨市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "唐山": {
+  "lon": 118.173852,
+  "lat": 39.629361,
+  "province": "河北省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L527",
+  "male": [
+   118.084696,
+   39.629361
+  ],
+  "female": [
+   118.263008,
+   39.629361
+  ],
+  "sourceCenter": [
+   118.173852,
+   39.629361
+  ],
+  "place": "河北省 / 唐山市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "商丘": {
+  "lon": 115.650859,
+  "lat": 34.41654,
+  "province": "河南省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L14900",
+  "male": [
+   115.567621,
+   34.41654
+  ],
+  "female": [
+   115.734097,
+   34.41654
+  ],
+  "sourceCenter": [
+   115.650859,
+   34.41654
+  ],
+  "place": "河南省 / 商丘市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "商洛": {
+  "lon": 109.913692,
+  "lat": 33.875063,
+  "province": "陕西省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L26654",
+  "male": [
+   109.830986,
+   33.875063
+  ],
+  "female": [
+   109.996398,
+   33.875063
+  ],
+  "sourceCenter": [
+   109.913692,
+   33.875063
+  ],
+  "place": "陕西省 / 商洛市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "喀什": {
+  "lon": 75.990977,
+  "lat": 39.468,
+  "province": "新疆维吾尔自治区",
+  "representative": true,
+  "displayNote": "以喀什展示维吾尔语。明确采自喀什的原声与仅标注全疆的录音分别保留原来源范围。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L28998",
+  "male": [
+   75.933958,
+   39.468
+  ],
+  "female": [
+   76.047996,
+   39.468
+  ],
+  "sourceCenter": [
+   75.990977,
+   39.468
+  ],
+  "place": "新疆维吾尔自治区 / 喀什地区 / 喀什市",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "嘉兴": {
+  "lon": 120.751303,
+  "lat": 30.749112,
+  "province": "浙江省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L8678",
+  "male": [
+   120.722109,
+   30.749112
+  ],
+  "female": [
+   120.780497,
+   30.749112
+  ],
+  "sourceCenter": [
+   120.751303,
+   30.749112
+  ],
+  "place": "浙江省 / 嘉兴市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "嘉兴·嘉善": {
+  "lon": 120.921897,
+  "lat": 30.833276,
+  "province": "浙江省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L8701",
+  "male": [
+   120.892677,
+   30.833276
+  ],
+  "female": [
+   120.951117,
+   30.833276
+  ],
+  "sourceCenter": [
+   120.921897,
+   30.833276
+  ],
+  "place": "浙江省 / 嘉兴市 / 嘉善县",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "四平": {
+  "lon": 124.344408,
+  "lat": 43.164199,
+  "province": "吉林省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L5475",
+  "male": [
+   124.311955,
+   43.184061
+  ],
+  "female": [
+   124.376861,
+   43.144337
+  ],
+  "sourceCenter": [
+   124.344408,
+   43.164199
+  ],
+  "place": "吉林省 / 四平市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "固原": {
+  "lon": 106.238474,
+  "lat": 36.016463,
+  "province": "宁夏回族自治区",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L28330",
+  "male": [
+   106.153579,
+   36.016463
+  ],
+  "female": [
+   106.323369,
+   36.016463
+  ],
+  "sourceCenter": [
+   106.238474,
+   36.016463
+  ],
+  "place": "宁夏回族自治区 / 固原市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "塔什库尔干": {
+  "lon": 75.226845,
+  "lat": 37.772174,
+  "province": "新疆维吾尔自治区",
+  "representative": false,
+  "displayNote": "语言档案标注塔什库尔干镇。地图以自治县行政中心近似标示。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L29098",
+  "male": [
+   75.171159,
+   37.772174
+  ],
+  "female": [
+   75.282531,
+   37.772174
+  ],
+  "sourceCenter": [
+   75.226845,
+   37.772174
+  ],
+  "place": "喀什地区 / 塔什库尔干塔吉克自治县",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "墨江·景星北部": {
+  "lon": 101.294101,
+  "lat": 23.524197,
+  "province": "云南省",
+  "representative": false,
+  "displayNote": "采录者提供的地理坐标。现场发音示范，原档依英语释义分段。",
+  "source": "https://sites.google.com/site/msealangs/audio-recordings/geo-coordinates",
+  "male": [
+   101.266737,
+   23.524197
+  ],
+  "female": [
+   101.321465,
+   23.524197
+  ],
+  "sourceCenter": [
+   101.294101,
+   23.524197
+  ],
+  "place": "云南 · 墨江哈尼族自治县景星乡太和村一带",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "墨江·景星南部": {
+  "lon": 101.35527,
+  "lat": 23.391445,
+  "province": "云南省",
+  "representative": false,
+  "displayNote": "采录者提供的地理坐标。现场发音示范，原档依英语释义分段。 原驻地紧靠底图边界，脚底就近留出岸线显示余量。",
+  "source": "https://sites.google.com/site/msealangs/audio-recordings/geo-coordinates",
+  "male": [
+   101.327933,
+   23.391445
+  ],
+  "female": [
+   101.382607,
+   23.391445
+  ],
+  "sourceCenter": [
+   101.3552702,
+   23.3914451
+  ],
+  "place": "云南 · 墨江哈尼族自治县景星乡正龙村一带",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "大同": {
+  "lon": 113.359591,
+  "lat": 40.095802,
+  "province": "山西省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L2054",
+  "male": [
+   113.269827,
+   40.095802
+  ],
+  "female": [
+   113.449355,
+   40.095802
+  ],
+  "sourceCenter": [
+   113.359591,
+   40.095802
+  ],
+  "place": "山西省 / 大同市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "大理": {
+  "lon": 100.300469,
+  "lat": 25.681498,
+  "province": "云南省",
+  "representative": false,
+  "displayNote": "原始来源标签为“云南大理”，县市层级未细分。取大理州府所在的大理市作为代表点。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L24635",
+  "male": [
+   100.224275,
+   25.681498
+  ],
+  "female": [
+   100.376663,
+   25.681498
+  ],
+  "sourceCenter": [
+   100.300469,
+   25.681498
+  ],
+  "place": "云南省 / 大理白族自治州 / 大理市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "大连": {
+  "lon": 121.609845,
+  "lat": 38.913188,
+  "province": "辽宁省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L4336",
+  "male": [
+   121.5776,
+   38.913188
+  ],
+  "female": [
+   121.64209,
+   38.913188
+  ],
+  "sourceCenter": [
+   121.609845,
+   38.913188
+  ],
+  "place": "辽宁省 / 大连市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "天水": {
+  "lon": 105.720897,
+  "lat": 34.582834,
+  "province": "甘肃省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L26916",
+  "male": [
+   105.637493,
+   34.582834
+  ],
+  "female": [
+   105.804301,
+   34.582834
+  ],
+  "sourceCenter": [
+   105.720897,
+   34.582834
+  ],
+  "place": "甘肃省 / 天水市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "天津": {
+  "lon": 117.195202,
+  "lat": 39.084303,
+  "province": "天津市",
+  "representative": true,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L158",
+  "male": [
+   117.162879,
+   39.084303
+  ],
+  "female": [
+   117.227525,
+   39.084303
+  ],
+  "sourceCenter": [
+   117.195202,
+   39.084303
+  ],
+  "place": "天津市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "太原": {
+  "lon": 112.543342,
+  "lat": 37.869914,
+  "province": "山西省",
+  "representative": true,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L1953",
+  "male": [
+   112.456357,
+   37.869914
+  ],
+  "female": [
+   112.630327,
+   37.869914
+  ],
+  "sourceCenter": [
+   112.543342,
+   37.869914
+  ],
+  "place": "山西省 / 太原市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "太原·小店": {
+  "lon": 112.559264,
+  "lat": 37.736342,
+  "province": "山西省",
+  "representative": false,
+  "displayNote": "原档明确地区，地图按行政中心标示。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L1958",
+  "male": [
+   112.527538,
+   37.736342
+  ],
+  "female": [
+   112.59099,
+   37.736342
+  ],
+  "sourceCenter": [
+   112.559264,
+   37.736342
+  ],
+  "place": "山西省 / 太原市 / 小店区",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "威海": {
+  "lon": 122.115455,
+  "lat": 37.512279,
+  "province": "山东省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L13121",
+  "male": [
+   122.091225,
+   37.496152
+  ],
+  "female": [
+   122.139685,
+   37.528406
+  ],
+  "sourceCenter": [
+   122.115455,
+   37.512279
+  ],
+  "place": "山东省 / 威海市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "娄底": {
+  "lon": 111.988968,
+  "lat": 27.703168,
+  "province": "湖南省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L17509",
+  "male": [
+   111.911411,
+   27.703168
+  ],
+  "female": [
+   112.066525,
+   27.703168
+  ],
+  "sourceCenter": [
+   111.988968,
+   27.703168
+  ],
+  "place": "湖南省 / 娄底市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "婺源县": {
+  "lon": 117.856448,
+  "lat": 29.251365,
+  "province": "江西省",
+  "representative": false,
+  "displayNote": "原档明确地区，地图按行政中心标示。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L12258",
+  "male": [
+   117.805998,
+   29.251365
+  ],
+  "female": [
+   117.906898,
+   29.251365
+  ],
+  "sourceCenter": [
+   117.856448,
+   29.251365
+  ],
+  "place": "江西省 / 上饶市 / 婺源县",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "孝感": {
+  "lon": 113.951448,
+  "lat": 30.920743,
+  "province": "湖北省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L15905",
+  "male": [
+   113.871405,
+   30.920743
+  ],
+  "female": [
+   114.031491,
+   30.920743
+  ],
+  "sourceCenter": [
+   113.951448,
+   30.920743
+  ],
+  "place": "湖北省 / 孝感市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "宁德": {
+  "lon": 119.543133,
+  "lat": 26.669707,
+  "province": "福建省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L11158",
+  "male": [
+   119.515056,
+   26.669707
+  ],
+  "female": [
+   119.57121,
+   26.669707
+  ],
+  "sourceCenter": [
+   119.543133,
+   26.669707
+  ],
+  "place": "福建省 / 宁德市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "宁波": {
+  "lon": 121.620442,
+  "lat": 29.862881,
+  "province": "浙江省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L8458",
+  "male": [
+   121.591511,
+   29.862881
+  ],
+  "female": [
+   121.649373,
+   29.862881
+  ],
+  "sourceCenter": [
+   121.620442,
+   29.862881
+  ],
+  "place": "浙江省 / 宁波市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "宁波·余姚": {
+  "lon": 121.150105,
+  "lat": 30.040282,
+  "province": "浙江省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L8535",
+  "male": [
+   121.121122,
+   30.040282
+  ],
+  "female": [
+   121.179088,
+   30.040282
+  ],
+  "sourceCenter": [
+   121.150105,
+   30.040282
+  ],
+  "place": "浙江省 / 宁波市 / 余姚市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "宁波·慈溪": {
+  "lon": 121.262182,
+  "lat": 30.173138,
+  "province": "浙江省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L8544",
+  "male": [
+   121.23316,
+   30.173138
+  ],
+  "female": [
+   121.291204,
+   30.173138
+  ],
+  "sourceCenter": [
+   121.262182,
+   30.173138
+  ],
+  "place": "浙江省 / 宁波市 / 慈溪市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "宁远县": {
+  "lon": 111.940706,
+  "lat": 25.573882,
+  "province": "湖南省",
+  "representative": false,
+  "displayNote": "原档明确地区，地图按行政中心标示。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L17339",
+  "male": [
+   111.891908,
+   25.573882
+  ],
+  "female": [
+   111.989504,
+   25.573882
+  ],
+  "sourceCenter": [
+   111.940706,
+   25.573882
+  ],
+  "place": "湖南省 / 永州市 / 宁远县",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "安庆": {
+  "lon": 117.109841,
+  "lat": 30.534089,
+  "province": "安徽省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L9745",
+  "male": [
+   117.030119,
+   30.534089
+  ],
+  "female": [
+   117.189563,
+   30.534089
+  ],
+  "sourceCenter": [
+   117.109841,
+   30.534089
+  ],
+  "place": "安徽省 / 安庆市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "安康": {
+  "lon": 109.024171,
+  "lat": 32.687518,
+  "province": "陕西省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L26553",
+  "male": [
+   108.942583,
+   32.687518
+  ],
+  "female": [
+   109.105759,
+   32.687518
+  ],
+  "sourceCenter": [
+   109.024171,
+   32.687518
+  ],
+  "place": "陕西省 / 安康市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "定西": {
+  "lon": 104.589723,
+  "lat": 35.60849,
+  "province": "甘肃省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L27333",
+  "male": [
+   104.505263,
+   35.60849
+  ],
+  "female": [
+   104.674183,
+   35.60849
+  ],
+  "sourceCenter": [
+   104.589723,
+   35.60849
+  ],
+  "place": "甘肃省 / 定西市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "宜兰·南山": {
+  "lon": 121.38078,
+  "lat": 24.43923,
+  "province": "台湾省",
+  "representative": false,
+  "displayNote": "以本人在同一访谈第 12、16 句自述的家乡南山定位，坐标指部落公共点。原声录制地址未披露。",
+  "source": "https://www.cip.gov.tw/data/bid/202309/T-72924117.pdf?c=5343231928D19CC64080722A9716B0EA&fn=4113C6B20DDACD37D2D5247C55FDEF86&s=13BBD43297F83456",
+  "male": [
+   121.353221,
+   24.43923
+  ],
+  "female": [
+   121.408339,
+   24.43923
+  ],
+  "sourceCenter": [
+   121.38078,
+   24.43923
+  ],
+  "place": "宜兰县大同乡南山部落（讲述人自述家乡）",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "宜昌": {
+  "lon": 111.281313,
+  "lat": 30.694614,
+  "province": "湖北省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L15591",
+  "male": [
+   111.201458,
+   30.694614
+  ],
+  "female": [
+   111.361168,
+   30.694614
+  ],
+  "sourceCenter": [
+   111.281313,
+   30.694614
+  ],
+  "place": "湖北省 / 宜昌市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "宜春": {
+  "lon": 114.411516,
+  "lat": 27.819346,
+  "province": "江西省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L11952",
+  "male": [
+   114.333876,
+   27.819346
+  ],
+  "female": [
+   114.489156,
+   27.819346
+  ],
+  "sourceCenter": [
+   114.411516,
+   27.819346
+  ],
+  "place": "江西省 / 宜春市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "宝鸡": {
+  "lon": 107.232989,
+  "lat": 34.364278,
+  "province": "陕西省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L25830",
+  "male": [
+   107.149803,
+   34.364278
+  ],
+  "female": [
+   107.316175,
+   34.364278
+  ],
+  "sourceCenter": [
+   107.232989,
+   34.364278
+  ],
+  "place": "陕西省 / 宝鸡市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "宣城": {
+  "lon": 118.754003,
+  "lat": 30.941496,
+  "province": "安徽省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L10310",
+  "male": [
+   118.673943,
+   30.941496
+  ],
+  "female": [
+   118.834063,
+   30.941496
+  ],
+  "sourceCenter": [
+   118.754003,
+   30.941496
+  ],
+  "place": "安徽省 / 宣城市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "宿迁": {
+  "lon": 118.269725,
+  "lat": 33.964538,
+  "province": "江苏省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L8263",
+  "male": [
+   118.186932,
+   33.964538
+  ],
+  "female": [
+   118.352518,
+   33.964538
+  ],
+  "sourceCenter": [
+   118.269725,
+   33.964538
+  ],
+  "place": "江苏省 / 宿迁市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "屏东": {
+  "lon": 120.63,
+  "lat": 22.33,
+  "province": "台湾省",
+  "representative": false,
+  "displayNote": "地图取屏东县南部作语种示意。讲述者自述家族与士文等地的联系，录音地点未公布。",
+  "source": "https://yeddapalemeq.blogspot.com/2011/03/yedda-palemeq.html",
+  "male": [
+   120.587421,
+   22.386249
+  ],
+  "female": [
+   120.672579,
+   22.273751
+  ],
+  "sourceCenter": [
+   120.63,
+   22.33
+  ],
+  "place": "屏东县 / 南部排湾语",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "山西·汾阳": {
+  "lon": 111.764369,
+  "lat": 37.260944,
+  "province": "山西省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L3112",
+  "male": [
+   111.709063,
+   37.260944
+  ],
+  "female": [
+   111.819675,
+   37.260944
+  ],
+  "sourceCenter": [
+   111.764369,
+   37.260944
+  ],
+  "place": "山西省 / 吕梁市 / 汾阳市",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "岳阳": {
+  "lon": 113.122952,
+  "lat": 29.359028,
+  "province": "湖南省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L16874",
+  "male": [
+   113.044166,
+   29.359028
+  ],
+  "female": [
+   113.201738,
+   29.359028
+  ],
+  "sourceCenter": [
+   113.122952,
+   29.359028
+  ],
+  "place": "湖南省 / 岳阳市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "川渝": {
+  "lon": 105.836905,
+  "lat": 30.193849,
+  "province": "重庆市",
+  "representative": false,
+  "displayNote": "采用川渝毗邻的重庆潼南区作为跨省示意点。仅作方言范围示意，来源未指明具体录音地点。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L20598",
+  "male": [
+   105.75746,
+   30.193849
+  ],
+  "female": [
+   105.91635,
+   30.193849
+  ],
+  "sourceCenter": [
+   105.836905,
+   30.193849
+  ],
+  "place": "重庆市 / 潼南区",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "巴中": {
+  "lon": 106.743407,
+  "lat": 31.870036,
+  "province": "四川省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L22081",
+  "male": [
+   106.662551,
+   31.870036
+  ],
+  "female": [
+   106.824263,
+   31.870036
+  ],
+  "sourceCenter": [
+   106.743407,
+   31.870036
+  ],
+  "place": "四川省 / 巴中市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "巴彦淖尔": {
+  "lon": 107.382181,
+  "lat": 40.741545,
+  "province": "内蒙古自治区",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L3791",
+  "male": [
+   107.291551,
+   40.741545
+  ],
+  "female": [
+   107.472811,
+   40.741545
+  ],
+  "sourceCenter": [
+   107.382181,
+   40.741545
+  ],
+  "place": "内蒙古自治区 / 巴彦淖尔市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "常州": {
+  "lon": 119.969352,
+  "lat": 31.813367,
+  "province": "江苏省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L7606",
+  "male": [
+   119.888546,
+   31.813367
+  ],
+  "female": [
+   120.050158,
+   31.813367
+  ],
+  "sourceCenter": [
+   119.969352,
+   31.813367
+  ],
+  "place": "江苏省 / 常州市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "常德": {
+  "lon": 111.69345,
+  "lat": 29.034477,
+  "province": "湖南省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L16966",
+  "male": [
+   111.614913,
+   29.034477
+  ],
+  "female": [
+   111.771987,
+   29.034477
+  ],
+  "sourceCenter": [
+   111.69345,
+   29.034477
+  ],
+  "place": "湖南省 / 常德市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "平凉": {
+  "lon": 106.660703,
+  "lat": 35.542891,
+  "province": "甘肃省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L27102",
+  "male": [
+   106.576313,
+   35.542891
+  ],
+  "female": [
+   106.745093,
+   35.542891
+  ],
+  "sourceCenter": [
+   106.660703,
+   35.542891
+  ],
+  "place": "甘肃省 / 平凉市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "广东·潮汕": {
+  "lon": 116.583831,
+  "lat": 23.542335,
+  "province": "广东省",
+  "representative": false,
+  "displayNote": "采用位于潮汕地区的交通枢纽作为跨市示意点。仅作方言范围示意，来源未指明具体录音地点。",
+  "source": "https://ditu.amap.com/place/B03000MXLA",
+  "male": [
+   116.50893,
+   23.542335
+  ],
+  "female": [
+   116.658732,
+   23.542335
+  ],
+  "sourceCenter": [
+   116.583831,
+   23.542335
+  ],
+  "place": "广东省 / 潮州市 / 潮安区 / 沙溪镇潮汕站",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "广元": {
+  "lon": 105.840293,
+  "lat": 32.438168,
+  "province": "四川省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L21305",
+  "male": [
+   105.758931,
+   32.438168
+  ],
+  "female": [
+   105.921655,
+   32.438168
+  ],
+  "sourceCenter": [
+   105.840293,
+   32.438168
+  ],
+  "place": "四川省 / 广元市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "广安": {
+  "lon": 106.628864,
+  "lat": 30.459135,
+  "province": "四川省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L21859",
+  "male": [
+   106.549203,
+   30.459135
+  ],
+  "female": [
+   106.708525,
+   30.459135
+  ],
+  "sourceCenter": [
+   106.628864,
+   30.459135
+  ],
+  "place": "四川省 / 广安市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "广州": {
+  "lon": 113.259172,
+  "lat": 23.132739,
+  "province": "广东省",
+  "representative": true,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L17659",
+  "male": [
+   113.231888,
+   23.132739
+  ],
+  "female": [
+   113.286456,
+   23.132739
+  ],
+  "sourceCenter": [
+   113.259172,
+   23.132739
+  ],
+  "place": "广东省 / 广州市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "庆阳": {
+  "lon": 107.638699,
+  "lat": 35.709862,
+  "province": "甘肃省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L27250",
+  "male": [
+   107.554132,
+   35.709862
+  ],
+  "female": [
+   107.723266,
+   35.709862
+  ],
+  "sourceCenter": [
+   107.638699,
+   35.709862
+  ],
+  "place": "甘肃省 / 庆阳市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "廉江·雅塘": {
+  "lon": 110.050716,
+  "lat": 21.61165,
+  "province": "广东省",
+  "representative": false,
+  "displayNote": "坐标与方言点取自原站地点／语言地图。 原驻地紧靠底图边界，脚底就近留出岸线显示余量。",
+  "source": "https://phonemica.net/x/543746312bd553930782aafa/0",
+  "male": [
+   110.023729,
+   21.61165
+  ],
+  "female": [
+   110.077703,
+   21.61165
+  ],
+  "sourceCenter": [
+   110.050716,
+   21.6116496
+  ],
+  "place": "广东省 · 湛江市 · 廉江市 · 雅塘镇",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "开封": {
+  "lon": 114.308432,
+  "lat": 34.798973,
+  "province": "河南省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L13823",
+  "male": [
+   114.22481,
+   34.798973
+  ],
+  "female": [
+   114.392054,
+   34.798973
+  ],
+  "sourceCenter": [
+   114.308432,
+   34.798973
+  ],
+  "place": "河南省 / 开封市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "张北县": {
+  "lon": 114.713577,
+  "lat": 41.157284,
+  "province": "河北省",
+  "representative": false,
+  "displayNote": "原档明确地区，地图按行政中心标示。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L1370",
+  "male": [
+   114.655114,
+   41.157284
+  ],
+  "female": [
+   114.77204,
+   41.157284
+  ],
+  "sourceCenter": [
+   114.713577,
+   41.157284
+  ],
+  "place": "河北省 / 张家口市 / 张北县",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "徐州": {
+  "lon": 117.278009,
+  "lat": 34.205521,
+  "province": "江苏省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L7505",
+  "male": [
+   117.19498,
+   34.205521
+  ],
+  "female": [
+   117.361038,
+   34.205521
+  ],
+  "sourceCenter": [
+   117.278009,
+   34.205521
+  ],
+  "place": "江苏省 / 徐州市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "德州": {
+  "lon": 116.353351,
+  "lat": 37.435632,
+  "province": "山东省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L13334",
+  "male": [
+   116.266873,
+   37.435632
+  ],
+  "female": [
+   116.439829,
+   37.435632
+  ],
+  "sourceCenter": [
+   116.353351,
+   37.435632
+  ],
+  "place": "山东省 / 德州市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "德阳": {
+  "lon": 104.395115,
+  "lat": 31.129589,
+  "province": "四川省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L21148",
+  "male": [
+   104.314897,
+   31.129589
+  ],
+  "female": [
+   104.475333,
+   31.129589
+  ],
+  "sourceCenter": [
+   104.395115,
+   31.129589
+  ],
+  "place": "四川省 / 德阳市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "忻州": {
+  "lon": 112.727589,
+  "lat": 38.415382,
+  "province": "山西省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L2698",
+  "male": [
+   112.639951,
+   38.415382
+  ],
+  "female": [
+   112.815227,
+   38.415382
+  ],
+  "sourceCenter": [
+   112.727589,
+   38.415382
+  ],
+  "place": "山西省 / 忻州市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "怀化": {
+  "lon": 109.996923,
+  "lat": 27.573135,
+  "province": "湖南省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L17390",
+  "male": [
+   109.919458,
+   27.573135
+  ],
+  "female": [
+   110.074388,
+   27.573135
+  ],
+  "sourceCenter": [
+   109.996923,
+   27.573135
+  ],
+  "place": "湖南省 / 怀化市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "恩平": {
+  "lon": 112.299758,
+  "lat": 22.186522,
+  "province": "广东省",
+  "representative": false,
+  "displayNote": "采用已核对行政区编码的市县驻地作为地区代表点。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L18189",
+  "male": [
+   112.252221,
+   22.186522
+  ],
+  "female": [
+   112.347295,
+   22.186522
+  ],
+  "sourceCenter": [
+   112.299758,
+   22.186522
+  ],
+  "place": "广东省 / 江门市 / 恩平市",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "恩施土家族苗族自治州": {
+  "lon": 109.483191,
+  "lat": 30.274658,
+  "province": "湖北省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L16266",
+  "male": [
+   109.40368,
+   30.274658
+  ],
+  "female": [
+   109.562702,
+   30.274658
+  ],
+  "sourceCenter": [
+   109.483191,
+   30.274658
+  ],
+  "place": "湖北省 / 恩施土家族苗族自治州",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "成都": {
+  "lon": 104.063801,
+  "lat": 30.575418,
+  "province": "四川省",
+  "representative": true,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L20762",
+  "male": [
+   103.984045,
+   30.575418
+  ],
+  "female": [
+   104.143557,
+   30.575418
+  ],
+  "sourceCenter": [
+   104.063801,
+   30.575418
+  ],
+  "place": "四川省 / 成都市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "成都·彭州": {
+  "lon": 103.955535,
+  "lat": 30.992992,
+  "province": "四川省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L20911",
+  "male": [
+   103.904187,
+   30.992992
+  ],
+  "female": [
+   104.006883,
+   30.992992
+  ],
+  "sourceCenter": [
+   103.955535,
+   30.992992
+  ],
+  "place": "四川省 / 成都市 / 彭州市",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "扬州": {
+  "lon": 119.40735,
+  "lat": 32.396282,
+  "province": "江苏省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L8068",
+  "male": [
+   119.326026,
+   32.396282
+  ],
+  "female": [
+   119.488674,
+   32.396282
+  ],
+  "sourceCenter": [
+   119.40735,
+   32.396282
+  ],
+  "place": "江苏省 / 扬州市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "扬州·江都": {
+  "lon": 119.564666,
+  "lat": 32.437926,
+  "province": "江苏省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L8091",
+  "male": [
+   119.512511,
+   32.437926
+  ],
+  "female": [
+   119.616821,
+   32.437926
+  ],
+  "sourceCenter": [
+   119.564666,
+   32.437926
+  ],
+  "place": "江苏省 / 扬州市 / 江都区",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "扬州·高邮": {
+  "lon": 119.453481,
+  "lat": 32.783414,
+  "province": "江苏省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L8118",
+  "male": [
+   119.401125,
+   32.783414
+  ],
+  "female": [
+   119.505837,
+   32.783414
+  ],
+  "sourceCenter": [
+   119.453481,
+   32.783414
+  ],
+  "place": "江苏省 / 扬州市 / 高邮市",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "抚州": {
+  "lon": 116.353057,
+  "lat": 27.952122,
+  "province": "江西省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L12053",
+  "male": [
+   116.275321,
+   27.952122
+  ],
+  "female": [
+   116.430793,
+   27.952122
+  ],
+  "sourceCenter": [
+   116.353057,
+   27.952122
+  ],
+  "place": "江西省 / 抚州市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "拉萨": {
+  "lon": 91.170453,
+  "lat": 29.656276,
+  "province": "西藏自治区",
+  "representative": true,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L24901",
+  "male": [
+   91.091436,
+   29.656276
+  ],
+  "female": [
+   91.24947,
+   29.656276
+  ],
+  "sourceCenter": [
+   91.170453,
+   29.656276
+  ],
+  "place": "西藏自治区 / 拉萨市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "揭阳": {
+  "lon": 116.368028,
+  "lat": 23.553371,
+  "province": "广东省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L18872",
+  "male": [
+   116.340658,
+   23.553371
+  ],
+  "female": [
+   116.395398,
+   23.553371
+  ],
+  "sourceCenter": [
+   116.368028,
+   23.553371
+  ],
+  "place": "广东省 / 揭阳市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "新乡": {
+  "lon": 113.920887,
+  "lat": 35.304179,
+  "province": "河南省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L14301",
+  "male": [
+   113.836746,
+   35.304179
+  ],
+  "female": [
+   114.005028,
+   35.304179
+  ],
+  "sourceCenter": [
+   113.920887,
+   35.304179
+  ],
+  "place": "河南省 / 新乡市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "新兴县": {
+  "lon": 112.220014,
+  "lat": 22.698753,
+  "province": "广东省",
+  "representative": false,
+  "displayNote": "原档明确地区，地图按行政中心标示。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L18951",
+  "male": [
+   112.172301,
+   22.698753
+  ],
+  "female": [
+   112.267727,
+   22.698753
+  ],
+  "sourceCenter": [
+   112.220014,
+   22.698753
+  ],
+  "place": "广东省 / 云浮市 / 新兴县",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "新北": {
+  "lon": 121.465594,
+  "lat": 25.012079,
+  "province": "台湾省",
+  "representative": false,
+  "displayNote": "以市政府门牌在 Esri 世界地址库取得 WGS84 点。",
+  "source": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&SingleLine=%E6%96%B0%E5%8C%97%E5%B8%82%E6%9D%BF%E6%A9%8B%E5%8D%80%E4%B8%AD%E5%B1%B1%E8%B7%AF%E4%B8%80%E6%AE%B5161%E8%99%9F&outFields=PlaceName%2CCity%2CRegion%2CAddr_type%2CPlace_addr&sourceCountry=TWN&outSR=4326&maxLocations=1",
+  "male": [
+   121.437908,
+   25.012079
+  ],
+  "female": [
+   121.49328,
+   25.012079
+  ],
+  "sourceCenter": [
+   121.465594,
+   25.012079
+  ],
+  "place": "新北市板橋區中山路一段161號（市政府）",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "新竹": {
+  "lon": 120.956027,
+  "lat": 24.784772,
+  "province": "台湾省",
+  "representative": false,
+  "displayNote": "坐标与方言点取自原站地点／语言地图。 原驻地紧靠底图边界，脚底就近留出岸线显示余量。",
+  "source": "https://phonemica.net/x/5437485d2bd553180882abd9/0",
+  "male": [
+   120.912086,
+   24.76617
+  ],
+  "female": [
+   120.999968,
+   24.803374
+  ],
+  "sourceCenter": [
+   120.9560272,
+   24.7847717
+  ],
+  "place": "台灣 · 新竹市",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "无锡": {
+  "lon": 120.307287,
+  "lat": 31.492961,
+  "province": "江苏省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L7431",
+  "male": [
+   120.245599,
+   31.448823
+  ],
+  "female": [
+   120.368975,
+   31.537099
+  ],
+  "sourceCenter": [
+   120.307287,
+   31.492961
+  ],
+  "place": "江苏省 / 无锡市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "无锡·宜兴": {
+  "lon": 119.817025,
+  "lat": 31.340502,
+  "province": "江苏省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L7490",
+  "male": [
+   119.765488,
+   31.340502
+  ],
+  "female": [
+   119.868562,
+   31.340502
+  ],
+  "sourceCenter": [
+   119.817025,
+   31.340502
+  ],
+  "place": "江苏省 / 无锡市 / 宜兴市",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "无锡·江阴": {
+  "lon": 120.280181,
+  "lat": 31.923608,
+  "province": "江苏省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L7481",
+  "male": [
+   120.22832,
+   31.923608
+  ],
+  "female": [
+   120.332042,
+   31.923608
+  ],
+  "sourceCenter": [
+   120.280181,
+   31.923608
+  ],
+  "place": "江苏省 / 无锡市 / 江阴市",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "昆明": {
+  "lon": 102.832252,
+  "lat": 24.884557,
+  "province": "云南省",
+  "representative": true,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L23553",
+  "male": [
+   102.756557,
+   24.884557
+  ],
+  "female": [
+   102.907947,
+   24.884557
+  ],
+  "sourceCenter": [
+   102.832252,
+   24.884557
+  ],
+  "place": "云南省 / 昆明市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "昆明·嵩明": {
+  "lon": 103.041574,
+  "lat": 25.330095,
+  "province": "云南省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L23648",
+  "male": [
+   102.992875,
+   25.330095
+  ],
+  "female": [
+   103.090273,
+   25.330095
+  ],
+  "sourceCenter": [
+   103.041574,
+   25.330095
+  ],
+  "place": "云南省 / 昆明市 / 嵩明县",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "昭通": {
+  "lon": 103.714989,
+  "lat": 27.341612,
+  "province": "云南省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L23930",
+  "male": [
+   103.637686,
+   27.341612
+  ],
+  "female": [
+   103.792292,
+   27.341612
+  ],
+  "sourceCenter": [
+   103.714989,
+   27.341612
+  ],
+  "place": "云南省 / 昭通市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "晋中": {
+  "lon": 112.746143,
+  "lat": 37.687326,
+  "province": "山西省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L2460",
+  "male": [
+   112.659372,
+   37.687326
+  ],
+  "female": [
+   112.832914,
+   37.687326
+  ],
+  "sourceCenter": [
+   112.746143,
+   37.687326
+  ],
+  "place": "山西省 / 晋中市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "晋城": {
+  "lon": 112.845903,
+  "lat": 35.491719,
+  "province": "山西省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L2330",
+  "male": [
+   112.761566,
+   35.491719
+  ],
+  "female": [
+   112.93024,
+   35.491719
+  ],
+  "sourceCenter": [
+   112.845903,
+   35.491719
+  ],
+  "place": "山西省 / 晋城市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "普洱": {
+  "lon": 100.96484,
+  "lat": 22.828224,
+  "province": "云南省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L24096",
+  "male": [
+   100.890337,
+   22.828224
+  ],
+  "female": [
+   101.039343,
+   22.828224
+  ],
+  "sourceCenter": [
+   100.96484,
+   22.828224
+  ],
+  "place": "云南省 / 普洱市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "景德镇": {
+  "lon": 117.179577,
+  "lat": 29.27704,
+  "province": "江西省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L11353",
+  "male": [
+   117.100854,
+   29.27704
+  ],
+  "female": [
+   117.2583,
+   29.27704
+  ],
+  "sourceCenter": [
+   117.179577,
+   29.27704
+  ],
+  "place": "江西省 / 景德镇市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "曲靖": {
+  "lon": 103.794262,
+  "lat": 25.493866,
+  "province": "云南省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L23690",
+  "male": [
+   103.718188,
+   25.493866
+  ],
+  "female": [
+   103.870336,
+   25.493866
+  ],
+  "sourceCenter": [
+   103.794262,
+   25.493866
+  ],
+  "place": "云南省 / 曲靖市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "杭州": {
+  "lon": 120.205355,
+  "lat": 30.248986,
+  "province": "浙江省",
+  "representative": true,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L8330",
+  "male": [
+   120.125865,
+   30.248986
+  ],
+  "female": [
+   120.284845,
+   30.248986
+  ],
+  "sourceCenter": [
+   120.205355,
+   30.248986
+  ],
+  "place": "浙江省 / 杭州市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "杭州·余杭": {
+  "lon": 119.974123,
+  "lat": 30.276237,
+  "province": "浙江省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L8380",
+  "male": [
+   119.923154,
+   30.276237
+  ],
+  "female": [
+   120.025092,
+   30.276237
+  ],
+  "sourceCenter": [
+   119.974123,
+   30.276237
+  ],
+  "place": "浙江省 / 杭州市 / 余杭区",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "杭州·桐庐": {
+  "lon": 119.686934,
+  "lat": 29.796726,
+  "province": "浙江省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L8425",
+  "male": [
+   119.636211,
+   29.796726
+  ],
+  "female": [
+   119.737657,
+   29.796726
+  ],
+  "sourceCenter": [
+   119.686934,
+   29.796726
+  ],
+  "place": "浙江省 / 杭州市 / 桐庐县",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "杭州·萧山": {
+  "lon": 120.2598,
+  "lat": 30.186576,
+  "province": "浙江省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L8371",
+  "male": [
+   120.208877,
+   30.186576
+  ],
+  "female": [
+   120.310723,
+   30.186576
+  ],
+  "sourceCenter": [
+   120.2598,
+   30.186576
+  ],
+  "place": "浙江省 / 杭州市 / 萧山区",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "林州市": {
+  "lon": 113.813071,
+  "lat": 36.084217,
+  "province": "河南省",
+  "representative": false,
+  "displayNote": "原档明确地区，地图按行政中心标示。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L14230",
+  "male": [
+   113.758604,
+   36.084217
+  ],
+  "female": [
+   113.867538,
+   36.084217
+  ],
+  "sourceCenter": [
+   113.813071,
+   36.084217
+  ],
+  "place": "河南省 / 安阳市 / 林州市",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "枣庄": {
+  "lon": 117.317865,
+  "lat": 34.811663,
+  "province": "山东省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L12596",
+  "male": [
+   117.23423,
+   34.811663
+  ],
+  "female": [
+   117.4015,
+   34.811663
+  ],
+  "sourceCenter": [
+   117.317865,
+   34.811663
+  ],
+  "place": "山东省 / 枣庄市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "柳州": {
+  "lon": 109.423467,
+  "lat": 24.329138,
+  "province": "广西壮族自治区",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L19114",
+  "male": [
+   109.348108,
+   24.329138
+  ],
+  "female": [
+   109.498826,
+   24.329138
+  ],
+  "sourceCenter": [
+   109.423467,
+   24.329138
+  ],
+  "place": "广西壮族自治区 / 柳州市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "柳州·鹿寨": {
+  "lon": 109.74604,
+  "lat": 24.475801,
+  "province": "广西壮族自治区",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L19173",
+  "male": [
+   109.697677,
+   24.475801
+  ],
+  "female": [
+   109.794403,
+   24.475801
+  ],
+  "sourceCenter": [
+   109.74604,
+   24.475801
+  ],
+  "place": "广西壮族自治区 / 柳州市 / 鹿寨县",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "桂林": {
+  "lon": 110.175118,
+  "lat": 25.238391,
+  "province": "广西壮族自治区",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L19215",
+  "male": [
+   110.099205,
+   25.238391
+  ],
+  "female": [
+   110.251031,
+   25.238391
+  ],
+  "sourceCenter": [
+   110.175118,
+   25.238391
+  ],
+  "place": "广西壮族自治区 / 桂林市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "桂林·兴安": {
+  "lon": 110.667389,
+  "lat": 25.615622,
+  "province": "广西壮族自治区",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L19301",
+  "male": [
+   110.618574,
+   25.615622
+  ],
+  "female": [
+   110.716204,
+   25.615622
+  ],
+  "sourceCenter": [
+   110.667389,
+   25.615622
+  ],
+  "place": "广西壮族自治区 / 桂林市 / 兴安县",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "桂林·恭城": {
+  "lon": 110.823699,
+  "lat": 24.834565,
+  "province": "广西壮族自治区",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L19355",
+  "male": [
+   110.775196,
+   24.834565
+  ],
+  "female": [
+   110.872202,
+   24.834565
+  ],
+  "sourceCenter": [
+   110.823699,
+   24.834565
+  ],
+  "place": "广西壮族自治区 / 桂林市 / 恭城瑶族自治县",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "桃园": {
+  "lon": 121.300831,
+  "lat": 24.993062,
+  "province": "台湾省",
+  "representative": false,
+  "displayNote": "以市政府门牌在 Esri 世界地址库取得 WGS84 点。",
+  "source": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&SingleLine=%E6%A1%83%E5%9C%92%E5%B8%82%E6%A1%83%E5%9C%92%E5%8D%80%E7%B8%A3%E5%BA%9C%E8%B7%AF1%E8%99%9F&outFields=PlaceName%2CCity%2CRegion%2CAddr_type%2CPlace_addr&sourceCountry=TWN&outSR=4326&maxLocations=1",
+  "male": [
+   121.273149,
+   24.993062
+  ],
+  "female": [
+   121.328513,
+   24.993062
+  ],
+  "sourceCenter": [
+   121.300831,
+   24.993062
+  ],
+  "place": "桃園市桃園區縣府路1號（市政府）",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "桃园·中坜": {
+  "lon": 121.2233,
+  "lat": 24.9564,
+  "province": "台湾省",
+  "representative": false,
+  "displayNote": "坐标与方言点取自原站地点／语言地图。",
+  "source": "https://phonemica.net/x/543743f02bd553f90382aacc/0",
+  "male": [
+   121.195626,
+   24.9564
+  ],
+  "female": [
+   121.250974,
+   24.9564
+  ],
+  "sourceCenter": [
+   121.2233,
+   24.9564
+  ],
+  "place": "台灣 · 桃園縣 · 中壢市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "梅州": {
+  "lon": 116.117213,
+  "lat": 24.291456,
+  "province": "广东省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L18491",
+  "male": [
+   116.041876,
+   24.291456
+  ],
+  "female": [
+   116.19255,
+   24.291456
+  ],
+  "sourceCenter": [
+   116.117213,
+   24.291456
+  ],
+  "place": "广东省 / 梅州市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "梅州·五华": {
+  "lon": 115.771004,
+  "lat": 23.935239,
+  "province": "广东省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L18532",
+  "male": [
+   115.722845,
+   23.935239
+  ],
+  "female": [
+   115.819163,
+   23.935239
+  ],
+  "sourceCenter": [
+   115.771004,
+   23.935239
+  ],
+  "place": "广东省 / 梅州市 / 五华县",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "梅州·平远": {
+  "lon": 115.886679,
+  "lat": 24.569969,
+  "province": "广东省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L18541",
+  "male": [
+   115.849603,
+   24.541675
+  ],
+  "female": [
+   115.923755,
+   24.598263
+  ],
+  "sourceCenter": [
+   115.886679,
+   24.569969
+  ],
+  "place": "广东省 / 梅州市 / 平远县",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "梅州·梅县": {
+  "lon": 116.076551,
+  "lat": 24.26881,
+  "province": "广东省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L18505",
+  "male": [
+   116.028267,
+   24.26881
+  ],
+  "female": [
+   116.124835,
+   24.26881
+  ],
+  "sourceCenter": [
+   116.076551,
+   24.26881
+  ],
+  "place": "广东省 / 梅州市 / 梅县区",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "梧州": {
+  "lon": 111.273923,
+  "lat": 23.479329,
+  "province": "广西壮族自治区",
+  "representative": false,
+  "displayNote": "采用已核对行政区编码的市县驻地作为地区代表点。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L19379",
+  "male": [
+   111.199058,
+   23.479329
+  ],
+  "female": [
+   111.348788,
+   23.479329
+  ],
+  "sourceCenter": [
+   111.273923,
+   23.479329
+  ],
+  "place": "广西壮族自治区 / 梧州市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "榆林": {
+  "lon": 109.728526,
+  "lat": 38.285246,
+  "province": "陕西省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L26434",
+  "male": [
+   109.641045,
+   38.285246
+  ],
+  "female": [
+   109.816007,
+   38.285246
+  ],
+  "sourceCenter": [
+   109.728526,
+   38.285246
+  ],
+  "place": "陕西省 / 榆林市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "武威": {
+  "lon": 102.636109,
+  "lat": 37.928697,
+  "province": "甘肃省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L26990",
+  "male": [
+   102.549054,
+   37.928697
+  ],
+  "female": [
+   102.723164,
+   37.928697
+  ],
+  "sourceCenter": [
+   102.636109,
+   37.928697
+  ],
+  "place": "甘肃省 / 武威市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "武汉": {
+  "lon": 114.299132,
+  "lat": 30.595773,
+  "province": "湖北省",
+  "representative": true,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L15315",
+  "male": [
+   114.219359,
+   30.595773
+  ],
+  "female": [
+   114.378905,
+   30.595773
+  ],
+  "sourceCenter": [
+   114.299132,
+   30.595773
+  ],
+  "place": "湖北省 / 武汉市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "毕节": {
+  "lon": 105.288315,
+  "lat": 27.286987,
+  "province": "贵州省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L23001",
+  "male": [
+   105.21105,
+   27.286987
+  ],
+  "female": [
+   105.36558,
+   27.286987
+  ],
+  "sourceCenter": [
+   105.288315,
+   27.286987
+  ],
+  "place": "贵州省 / 毕节市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "永州": {
+  "lon": 111.60824,
+  "lat": 26.423451,
+  "province": "湖南省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L17280",
+  "male": [
+   111.531563,
+   26.423451
+  ],
+  "female": [
+   111.684917,
+   26.423451
+  ],
+  "sourceCenter": [
+   111.60824,
+   26.423451
+  ],
+  "place": "湖南省 / 永州市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "汉中": {
+  "lon": 107.018687,
+  "lat": 33.068272,
+  "province": "陕西省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L26324",
+  "male": [
+   106.936748,
+   33.068272
+  ],
+  "female": [
+   107.100626,
+   33.068272
+  ],
+  "sourceCenter": [
+   107.018687,
+   33.068272
+  ],
+  "place": "陕西省 / 汉中市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "汕头": {
+  "lon": 116.677498,
+  "lat": 23.356817,
+  "province": "广东省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L18000",
+  "male": [
+   116.650169,
+   23.356817
+  ],
+  "female": [
+   116.704827,
+   23.356817
+  ],
+  "sourceCenter": [
+   116.677498,
+   23.356817
+  ],
+  "place": "广东省 / 汕头市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "汕尾": {
+  "lon": 115.370621,
+  "lat": 22.789843,
+  "province": "广东省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L18574",
+  "male": [
+   115.344001,
+   22.795059
+  ],
+  "female": [
+   115.397241,
+   22.784627
+  ],
+  "sourceCenter": [
+   115.370621,
+   22.789843
+  ],
+  "place": "广东省 / 汕尾市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "江门": {
+  "lon": 113.076105,
+  "lat": 22.581644,
+  "province": "广东省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L18130",
+  "male": [
+   113.048932,
+   22.581644
+  ],
+  "female": [
+   113.103278,
+   22.581644
+  ],
+  "sourceCenter": [
+   113.076105,
+   22.581644
+  ],
+  "place": "广东省 / 江门市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "江门·新会罗坑": {
+  "lon": 112.918633,
+  "lat": 22.463361,
+  "province": "广东省",
+  "representative": false,
+  "displayNote": "按完整省、市、县区和镇名，定位到乡镇驻地。 原驻地紧靠底图边界，脚底就近留出岸线显示余量。",
+  "source": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=%E5%B9%BF%E4%B8%9C%E7%9C%81%E6%B1%9F%E9%97%A8%E5%B8%82%E6%96%B0%E4%BC%9A%E5%8C%BA%E7%BD%97%E5%9D%91%E9%95%87&sourceCountry=CHN&outFields=Match_addr%2CAddr_type&outSR=4326&maxLocations=3&f=json",
+  "male": [
+   112.891483,
+   22.463361
+  ],
+  "female": [
+   112.945783,
+   22.463361
+  ],
+  "sourceCenter": [
+   112.918633,
+   22.463361001
+  ],
+  "place": "广东省江门市新会区罗坑镇",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "沁县": {
+  "lon": 112.692879,
+  "lat": 36.755973,
+  "province": "山西省",
+  "representative": false,
+  "displayNote": "原档明确地区，地图按行政中心标示。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L2306",
+  "male": [
+   112.637939,
+   36.755973
+  ],
+  "female": [
+   112.747819,
+   36.755973
+  ],
+  "sourceCenter": [
+   112.692879,
+   36.755973
+  ],
+  "place": "山西省 / 长治市 / 沁县",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "沈阳": {
+  "lon": 123.458614,
+  "lat": 41.67521,
+  "province": "辽宁省",
+  "representative": true,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L4208",
+  "male": [
+   123.366681,
+   41.67521
+  ],
+  "female": [
+   123.550547,
+   41.67521
+  ],
+  "sourceCenter": [
+   123.458614,
+   41.67521
+  ],
+  "place": "辽宁省 / 沈阳市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "泉州": {
+  "lon": 118.671186,
+  "lat": 24.877369,
+  "province": "福建省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L10754",
+  "male": [
+   118.646121,
+   24.866766
+  ],
+  "female": [
+   118.696251,
+   24.887972
+  ],
+  "sourceCenter": [
+   118.671186,
+   24.877369
+  ],
+  "place": "福建省 / 泉州市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "泉州·安溪": {
+  "lon": 118.181436,
+  "lat": 25.058789,
+  "province": "福建省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L10804",
+  "male": [
+   118.153739,
+   25.058789
+  ],
+  "female": [
+   118.209133,
+   25.058789
+  ],
+  "sourceCenter": [
+   118.181436,
+   25.058789
+  ],
+  "place": "福建省 / 泉州市 / 安溪县",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "泉州·惠安": {
+  "lon": 118.776396,
+  "lat": 25.015263,
+  "province": "福建省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L10795",
+  "male": [
+   118.748709,
+   25.015263
+  ],
+  "female": [
+   118.804083,
+   25.015263
+  ],
+  "sourceCenter": [
+   118.776396,
+   25.015263
+  ],
+  "place": "福建省 / 泉州市 / 惠安县",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "泉州·晋江": {
+  "lon": 118.547155,
+  "lat": 24.784596,
+  "province": "福建省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L10849",
+  "male": [
+   118.51952,
+   24.784596
+  ],
+  "female": [
+   118.57479,
+   24.784596
+  ],
+  "sourceCenter": [
+   118.547155,
+   24.784596
+  ],
+  "place": "福建省 / 泉州市 / 晋江市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "泉州·永春": {
+  "lon": 118.289379,
+  "lat": 25.324612,
+  "province": "福建省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L10813",
+  "male": [
+   118.261622,
+   25.324612
+  ],
+  "female": [
+   118.317136,
+   25.324612
+  ],
+  "sourceCenter": [
+   118.289379,
+   25.324612
+  ],
+  "place": "福建省 / 泉州市 / 永春县",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "泰安": {
+  "lon": 117.080904,
+  "lat": 36.201538,
+  "province": "山东省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L13056",
+  "male": [
+   116.995809,
+   36.201538
+  ],
+  "female": [
+   117.165999,
+   36.201538
+  ],
+  "sourceCenter": [
+   117.080904,
+   36.201538
+  ],
+  "place": "山东省 / 泰安市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "泰州": {
+  "lon": 119.918147,
+  "lat": 32.458918,
+  "province": "江苏省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L8198",
+  "male": [
+   119.836767,
+   32.458918
+  ],
+  "female": [
+   119.999527,
+   32.458918
+  ],
+  "sourceCenter": [
+   119.918147,
+   32.458918
+  ],
+  "place": "江苏省 / 泰州市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "泸州": {
+  "lon": 105.43827,
+  "lat": 28.874009,
+  "province": "四川省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L21074",
+  "male": [
+   105.359855,
+   28.874009
+  ],
+  "female": [
+   105.516685,
+   28.874009
+  ],
+  "sourceCenter": [
+   105.43827,
+   28.874009
+  ],
+  "place": "四川省 / 泸州市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "洛阳": {
+  "lon": 112.447629,
+  "lat": 34.620714,
+  "province": "河南省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L13915",
+  "male": [
+   112.364187,
+   34.620714
+  ],
+  "female": [
+   112.531071,
+   34.620714
+  ],
+  "sourceCenter": [
+   112.447629,
+   34.620714
+  ],
+  "place": "河南省 / 洛阳市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "洛阳·洛宁": {
+  "lon": 111.646981,
+  "lat": 34.390839,
+  "province": "河南省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L14028",
+  "male": [
+   111.59364,
+   34.390839
+  ],
+  "female": [
+   111.700322,
+   34.390839
+  ],
+  "sourceCenter": [
+   111.646981,
+   34.390839
+  ],
+  "place": "河南省 / 洛阳市 / 洛宁县",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "济南": {
+  "lon": 117.113998,
+  "lat": 36.651634,
+  "province": "山东省",
+  "representative": true,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L12293",
+  "male": [
+   117.028408,
+   36.651634
+  ],
+  "female": [
+   117.199588,
+   36.651634
+  ],
+  "sourceCenter": [
+   117.113998,
+   36.651634
+  ],
+  "place": "山东省 / 济南市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "济宁": {
+  "lon": 116.581822,
+  "lat": 35.415561,
+  "province": "山东省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L12946",
+  "male": [
+   116.497565,
+   35.415561
+  ],
+  "female": [
+   116.666079,
+   35.415561
+  ],
+  "sourceCenter": [
+   116.581822,
+   35.415561
+  ],
+  "place": "山东省 / 济宁市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "海东·乐都": {
+  "lon": 102.399593,
+  "lat": 36.482181,
+  "province": "青海省",
+  "representative": false,
+  "displayNote": "采用已核对行政区编码的市县驻地作为地区代表点。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L27755",
+  "male": [
+   102.344848,
+   36.482181
+  ],
+  "female": [
+   102.454338,
+   36.482181
+  ],
+  "sourceCenter": [
+   102.399593,
+   36.482181
+  ],
+  "place": "青海省 / 海东市 / 乐都区",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "海北藏族自治州": {
+  "lon": 100.899491,
+  "lat": 36.954658,
+  "province": "青海省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L27815",
+  "male": [
+   100.813562,
+   36.954658
+  ],
+  "female": [
+   100.98542,
+   36.954658
+  ],
+  "sourceCenter": [
+   100.899491,
+   36.954658
+  ],
+  "place": "青海省 / 海北藏族自治州",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "海南": {
+  "lon": 110.344382,
+  "lat": 20.020652,
+  "province": "海南省",
+  "representative": false,
+  "displayNote": "采用海口的海南省行政中心。仅作方言范围示意，来源未指明具体录音地点。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L20154",
+  "male": [
+   110.317678,
+   20.020652
+  ],
+  "female": [
+   110.371086,
+   20.020652
+  ],
+  "sourceCenter": [
+   110.344382,
+   20.020652
+  ],
+  "place": "海南省",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "海口": {
+  "lon": 110.195863,
+  "lat": 20.048427,
+  "province": "海南省",
+  "representative": true,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L20159",
+  "male": [
+   110.169155,
+   20.048427
+  ],
+  "female": [
+   110.222571,
+   20.048427
+  ],
+  "sourceCenter": [
+   110.195863,
+   20.048427
+  ],
+  "place": "海南省 / 海口市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "海口·演丰": {
+  "lon": 110.556341,
+  "lat": 19.952273,
+  "province": "海南省",
+  "representative": false,
+  "displayNote": "Esri 地名查询精确匹配本镇，返回 WGS84 乡镇代表点。",
+  "source": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&SingleLine=%E6%B5%B7%E5%8D%97%E7%9C%81%E6%B5%B7%E5%8F%A3%E5%B8%82%E7%BE%8E%E5%85%B0%E5%8C%BA%E6%BC%94%E4%B8%B0%E9%95%87&outFields=PlaceName%2CCity%2CRegion%2CAddr_type%2CPlace_addr&sourceCountry=CHN&outSR=4326&maxLocations=1",
+  "male": [
+   110.529649,
+   19.952273
+  ],
+  "female": [
+   110.583033,
+   19.952273
+  ],
+  "sourceCenter": [
+   110.556341,
+   19.952273
+  ],
+  "place": "海南省 / 海口市 / 美兰区 / 演丰镇",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "涉县": {
+  "lon": 113.685817,
+  "lat": 36.585991,
+  "province": "河北省",
+  "representative": false,
+  "displayNote": "讲述者自述涉县，地图以县治示意，未定位到具体乡镇。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L824",
+  "male": [
+   113.630998,
+   36.585991
+  ],
+  "female": [
+   113.740636,
+   36.585991
+  ],
+  "sourceCenter": [
+   113.685817,
+   36.585991
+  ],
+  "place": "河北省 / 邯郸市 / 涉县",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "涉县·固新": {
+  "lon": 113.756,
+  "lat": 36.469,
+  "province": "河北省",
+  "representative": false,
+  "displayNote": "档案标注固新镇，和邯郸市区分开展示。",
+  "source": "https://phonemica.net/x/543746312bd553930782ab11/0",
+  "male": [
+   113.724801,
+   36.469
+  ],
+  "female": [
+   113.787199,
+   36.469
+  ],
+  "sourceCenter": [
+   113.756,
+   36.469
+  ],
+  "place": "邯郸市 / 涉县 / 固新镇",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "淄博": {
+  "lon": 118.048925,
+  "lat": 36.813275,
+  "province": "山东省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L12513",
+  "male": [
+   117.963155,
+   36.813275
+  ],
+  "female": [
+   118.134695,
+   36.813275
+  ],
+  "sourceCenter": [
+   118.048925,
+   36.813275
+  ],
+  "place": "山东省 / 淄博市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "淮北": {
+  "lon": 116.792958,
+  "lat": 33.957683,
+  "province": "安徽省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L9651",
+  "male": [
+   116.710172,
+   33.957683
+  ],
+  "female": [
+   116.875744,
+   33.957683
+  ],
+  "sourceCenter": [
+   116.792958,
+   33.957683
+  ],
+  "place": "安徽省 / 淮北市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "淮安": {
+  "lon": 119.107541,
+  "lat": 33.552774,
+  "province": "江苏省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L7902",
+  "male": [
+   119.025145,
+   33.552774
+  ],
+  "female": [
+   119.189937,
+   33.552774
+  ],
+  "sourceCenter": [
+   119.107541,
+   33.552774
+  ],
+  "place": "江苏省 / 淮安市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "深圳": {
+  "lon": 114.052831,
+  "lat": 22.546253,
+  "province": "广东省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L17870",
+  "male": [
+   114.025665,
+   22.546253
+  ],
+  "female": [
+   114.079997,
+   22.546253
+  ],
+  "sourceCenter": [
+   114.052831,
+   22.546253
+  ],
+  "place": "广东省 / 深圳市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "清城区": {
+  "lon": 113.057126,
+  "lat": 23.700351,
+  "province": "广东省",
+  "representative": false,
+  "displayNote": "原档明确地区，地图按行政中心标示。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L18738",
+  "male": [
+   113.009054,
+   23.700351
+  ],
+  "female": [
+   113.105198,
+   23.700351
+  ],
+  "sourceCenter": [
+   113.057126,
+   23.700351
+  ],
+  "place": "广东省 / 清远市 / 清城区",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "清远": {
+  "lon": 113.050629,
+  "lat": 23.684535,
+  "province": "广东省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L18733",
+  "male": [
+   112.975646,
+   23.684535
+  ],
+  "female": [
+   113.125612,
+   23.684535
+  ],
+  "sourceCenter": [
+   113.050629,
+   23.684535
+  ],
+  "place": "广东省 / 清远市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "温州": {
+  "lon": 120.695228,
+  "lat": 27.997138,
+  "province": "浙江省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L8559",
+  "male": [
+   120.666813,
+   27.997138
+  ],
+  "female": [
+   120.723643,
+   27.997138
+  ],
+  "sourceCenter": [
+   120.695228,
+   27.997138
+  ],
+  "place": "浙江省 / 温州市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "温州·乐清虹桥": {
+  "lon": 121.033587,
+  "lat": 28.223964,
+  "province": "浙江省",
+  "representative": false,
+  "displayNote": "高德公开地名点按完整市、区县和乡镇名称匹配。",
+  "source": "https://www.amap.com/place/B0FFG3BGKY",
+  "male": [
+   121.005112,
+   28.223964
+  ],
+  "female": [
+   121.062062,
+   28.223964
+  ],
+  "sourceCenter": [
+   121.033587,
+   28.223964
+  ],
+  "place": "温州市乐清市虹桥镇",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "温州·苍南": {
+  "lon": 120.421604,
+  "lat": 27.521652,
+  "province": "浙江省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L8618",
+  "male": [
+   120.393313,
+   27.521652
+  ],
+  "female": [
+   120.449895,
+   27.521652
+  ],
+  "sourceCenter": [
+   120.421604,
+   27.521652
+  ],
+  "place": "浙江省 / 温州市 / 苍南县",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "湖州": {
+  "lon": 120.082009,
+  "lat": 30.896224,
+  "province": "浙江省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L8752",
+  "male": [
+   120.001987,
+   30.896224
+  ],
+  "female": [
+   120.162031,
+   30.896224
+  ],
+  "sourceCenter": [
+   120.082009,
+   30.896224
+  ],
+  "place": "浙江省 / 湖州市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "湖州·德清": {
+  "lon": 119.972762,
+  "lat": 30.544988,
+  "province": "浙江省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L8775",
+  "male": [
+   119.921652,
+   30.544988
+  ],
+  "female": [
+   120.023872,
+   30.544988
+  ],
+  "sourceCenter": [
+   119.972762,
+   30.544988
+  ],
+  "place": "浙江省 / 湖州市 / 德清县",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "湘潭": {
+  "lon": 112.940018,
+  "lat": 27.834817,
+  "province": "湖南省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L16580",
+  "male": [
+   112.862367,
+   27.834817
+  ],
+  "female": [
+   113.017669,
+   27.834817
+  ],
+  "sourceCenter": [
+   112.940018,
+   27.834817
+  ],
+  "place": "湖南省 / 湘潭市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "湘西土家族苗族自治州": {
+  "lon": 109.668736,
+  "lat": 28.219476,
+  "province": "湖南省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L17565",
+  "male": [
+   109.590807,
+   28.219476
+  ],
+  "female": [
+   109.746665,
+   28.219476
+  ],
+  "sourceCenter": [
+   109.668736,
+   28.219476
+  ],
+  "place": "湖南省 / 湘西土家族苗族自治州",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "湛江": {
+  "lon": 110.353054,
+  "lat": 21.2725,
+  "province": "广东省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L18204",
+  "male": [
+   110.32613,
+   21.2725
+  ],
+  "female": [
+   110.379978,
+   21.2725
+  ],
+  "sourceCenter": [
+   110.353054,
+   21.2725
+  ],
+  "place": "广东省 / 湛江市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "滁州": {
+  "lon": 118.328022,
+  "lat": 32.257887,
+  "province": "安徽省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L9920",
+  "male": [
+   118.246822,
+   32.257887
+  ],
+  "female": [
+   118.409222,
+   32.257887
+  ],
+  "sourceCenter": [
+   118.328022,
+   32.257887
+  ],
+  "place": "安徽省 / 滁州市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "滨州": {
+  "lon": 117.964844,
+  "lat": 37.382053,
+  "province": "山东省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L13527",
+  "male": [
+   117.933269,
+   37.382053
+  ],
+  "female": [
+   117.996419,
+   37.382053
+  ],
+  "sourceCenter": [
+   117.964844,
+   37.382053
+  ],
+  "place": "山东省 / 滨州市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "漯河": {
+  "lon": 114.010691,
+  "lat": 33.581885,
+  "province": "河南省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L14651",
+  "male": [
+   113.928267,
+   33.581885
+  ],
+  "female": [
+   114.093115,
+   33.581885
+  ],
+  "sourceCenter": [
+   114.010691,
+   33.581885
+  ],
+  "place": "河南省 / 漯河市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "漳州": {
+  "lon": 117.642519,
+  "lat": 24.518284,
+  "province": "福建省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L10873",
+  "male": [
+   117.614943,
+   24.518284
+  ],
+  "female": [
+   117.670095,
+   24.518284
+  ],
+  "sourceCenter": [
+   117.642519,
+   24.518284
+  ],
+  "place": "福建省 / 漳州市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "漳州·平和": {
+  "lon": 117.309834,
+  "lat": 24.366584,
+  "province": "福建省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L10959",
+  "male": [
+   117.282291,
+   24.366584
+  ],
+  "female": [
+   117.337377,
+   24.366584
+  ],
+  "sourceCenter": [
+   117.309834,
+   24.366584
+  ],
+  "place": "福建省 / 漳州市 / 平和县",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "漳州·龙海白水": {
+  "lon": 117.865822,
+  "lat": 24.334033,
+  "province": "福建省",
+  "representative": false,
+  "displayNote": "高德公开地名点按完整市、区县和乡镇名称匹配。",
+  "source": "https://www.amap.com/place/B02540343F",
+  "male": [
+   117.838286,
+   24.334033
+  ],
+  "female": [
+   117.893358,
+   24.334033
+  ],
+  "sourceCenter": [
+   117.865822,
+   24.334033
+  ],
+  "place": "漳州市龙海区白水镇人民政府",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "潍坊": {
+  "lon": 119.155825,
+  "lat": 36.707214,
+  "province": "山东省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L12827",
+  "male": [
+   119.124529,
+   36.707214
+  ],
+  "female": [
+   119.187121,
+   36.707214
+  ],
+  "sourceCenter": [
+   119.155825,
+   36.707214
+  ],
+  "place": "山东省 / 潍坊市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "潮州": {
+  "lon": 116.617542,
+  "lat": 23.660413,
+  "province": "广东省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L18834",
+  "male": [
+   116.59015,
+   23.660413
+  ],
+  "female": [
+   116.644934,
+   23.660413
+  ],
+  "sourceCenter": [
+   116.617542,
+   23.660413
+  ],
+  "place": "广东省 / 潮州市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "潮州·饶平汫洲": {
+  "lon": 116.936358,
+  "lat": 23.624889,
+  "province": "广东省",
+  "representative": false,
+  "displayNote": "高德公开地名点按完整市、区县和乡镇名称匹配。",
+  "source": "https://www.amap.com/place/B03000MFGI",
+  "male": [
+   116.908973,
+   23.624889
+  ],
+  "female": [
+   116.963743,
+   23.624889
+  ],
+  "sourceCenter": [
+   116.936358,
+   23.624889
+  ],
+  "place": "潮州市饶平县汫洲镇",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "澜沧·文东": {
+  "lon": 99.924155,
+  "lat": 23.222786,
+  "province": "云南省",
+  "representative": false,
+  "displayNote": "采录者提供的地理坐标。现场发音示范，原档依英语释义分段。 原驻地紧靠底图边界，脚底就近留出岸线显示余量。",
+  "source": "https://sites.google.com/site/msealangs/audio-recordings/geo-coordinates",
+  "male": [
+   99.896853,
+   23.222786
+  ],
+  "female": [
+   99.951457,
+   23.222786
+  ],
+  "sourceCenter": [
+   99.9241552,
+   23.2227861
+  ],
+  "place": "云南 · 澜沧拉祜族自治县文东乡帕赛村",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "濮阳": {
+  "lon": 115.023377,
+  "lat": 35.762751,
+  "province": "河南省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L14521",
+  "male": [
+   114.938754,
+   35.762751
+  ],
+  "female": [
+   115.108,
+   35.762751
+  ],
+  "sourceCenter": [
+   115.023377,
+   35.762751
+  ],
+  "place": "河南省 / 濮阳市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "烟台": {
+  "lon": 121.442535,
+  "lat": 37.46357,
+  "province": "山东省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L12717",
+  "male": [
+   121.413887,
+   37.474173
+  ],
+  "female": [
+   121.471183,
+   37.452967
+  ],
+  "sourceCenter": [
+   121.442535,
+   37.46357
+  ],
+  "place": "山东省 / 烟台市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "焦作": {
+  "lon": 113.235535,
+  "lat": 35.216235,
+  "province": "河南省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L14420",
+  "male": [
+   113.151485,
+   35.216235
+  ],
+  "female": [
+   113.319585,
+   35.216235
+  ],
+  "sourceCenter": [
+   113.235535,
+   35.216235
+  ],
+  "place": "河南省 / 焦作市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "玉林": {
+  "lon": 110.176494,
+  "lat": 22.656794,
+  "province": "广西壮族自治区",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L19650",
+  "male": [
+   110.102085,
+   22.656794
+  ],
+  "female": [
+   110.250903,
+   22.656794
+  ],
+  "sourceCenter": [
+   110.176494,
+   22.656794
+  ],
+  "place": "广西壮族自治区 / 玉林市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "玉林·兴业": {
+  "lon": 109.871012,
+  "lat": 22.739421,
+  "province": "广西壮族自治区",
+  "representative": false,
+  "displayNote": "采用已核对行政区编码的市县驻地作为地区代表点。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L19700",
+  "male": [
+   109.823285,
+   22.739421
+  ],
+  "female": [
+   109.918739,
+   22.739421
+  ],
+  "sourceCenter": [
+   109.871012,
+   22.739421
+  ],
+  "place": "广西壮族自治区 / 玉林市 / 兴业县",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "玉溪": {
+  "lon": 102.525367,
+  "lat": 24.349797,
+  "province": "云南省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L23782",
+  "male": [
+   102.449995,
+   24.349797
+  ],
+  "female": [
+   102.600739,
+   24.349797
+  ],
+  "sourceCenter": [
+   102.525367,
+   24.349797
+  ],
+  "place": "云南省 / 玉溪市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "甘孜藏族自治州": {
+  "lon": 101.960794,
+  "lat": 30.052344,
+  "province": "四川省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L22303",
+  "male": [
+   101.881462,
+   30.052344
+  ],
+  "female": [
+   102.040126,
+   30.052344
+  ],
+  "sourceCenter": [
+   101.960794,
+   30.052344
+  ],
+  "place": "四川省 / 甘孜藏族自治州",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "甘肃": {
+  "lon": 103.824353,
+  "lat": 36.060943,
+  "province": "甘肃省",
+  "representative": false,
+  "displayNote": "采用兰州的甘肃省行政中心。仅作方言范围示意，来源未指明具体录音地点。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L26734",
+  "male": [
+   103.73941,
+   36.060943
+  ],
+  "female": [
+   103.909296,
+   36.060943
+  ],
+  "sourceCenter": [
+   103.824353,
+   36.060943
+  ],
+  "place": "甘肃省",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "电白·水东": {
+  "lon": 111.002007,
+  "lat": 21.511597,
+  "province": "广东省",
+  "representative": false,
+  "displayNote": "坐标与方言点取自原站地点／语言地图。 原驻地紧靠底图边界，脚底就近留出岸线显示余量。",
+  "source": "https://phonemica.net/x/543748062bd553180882aabf/0",
+  "male": [
+   110.975039,
+   21.511597
+  ],
+  "female": [
+   111.028975,
+   21.511597
+  ],
+  "sourceCenter": [
+   111.002007,
+   21.5115966
+  ],
+  "place": "广东省 · 茂名市 · 电白县 · 水东镇",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "白银": {
+  "lon": 104.136051,
+  "lat": 36.545028,
+  "province": "甘肃省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L26860",
+  "male": [
+   104.050579,
+   36.545028
+  ],
+  "female": [
+   104.221523,
+   36.545028
+  ],
+  "sourceCenter": [
+   104.136051,
+   36.545028
+  ],
+  "place": "甘肃省 / 白银市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "益阳": {
+  "lon": 112.350293,
+  "lat": 28.558009,
+  "province": "湖南省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L17105",
+  "male": [
+   112.272114,
+   28.558009
+  ],
+  "female": [
+   112.428472,
+   28.558009
+  ],
+  "sourceCenter": [
+   112.350293,
+   28.558009
+  ],
+  "place": "湖南省 / 益阳市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "盐城": {
+  "lon": 120.157669,
+  "lat": 33.349603,
+  "province": "江苏省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L7976",
+  "male": [
+   120.127633,
+   33.349603
+  ],
+  "female": [
+   120.187705,
+   33.349603
+  ],
+  "sourceCenter": [
+   120.157669,
+   33.349603
+  ],
+  "place": "江苏省 / 盐城市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "盐城·东台": {
+  "lon": 120.315572,
+  "lat": 32.869644,
+  "province": "江苏省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L8053",
+  "male": [
+   120.2857,
+   32.869644
+  ],
+  "female": [
+   120.345444,
+   32.869644
+  ],
+  "sourceCenter": [
+   120.315572,
+   32.869644
+  ],
+  "place": "江苏省 / 盐城市 / 东台市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "石家庄": {
+  "lon": 114.508979,
+  "lat": 38.04137,
+  "province": "河北省",
+  "representative": true,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L318",
+  "male": [
+   114.42179,
+   38.04137
+  ],
+  "female": [
+   114.596168,
+   38.04137
+  ],
+  "sourceCenter": [
+   114.508979,
+   38.04137
+  ],
+  "place": "河北省 / 石家庄市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "福州": {
+  "lon": 119.291618,
+  "lat": 26.077397,
+  "province": "福建省",
+  "representative": true,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L10395",
+  "male": [
+   119.263685,
+   26.077397
+  ],
+  "female": [
+   119.319551,
+   26.077397
+  ],
+  "sourceCenter": [
+   119.291618,
+   26.077397
+  ],
+  "place": "福建省 / 福州市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "福州·平潭": {
+  "lon": 119.785427,
+  "lat": 25.501601,
+  "province": "福建省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L10499",
+  "male": [
+   119.764132,
+   25.517728
+  ],
+  "female": [
+   119.806722,
+   25.485474
+  ],
+  "sourceCenter": [
+   119.785427,
+   25.501601
+  ],
+  "place": "福建省 / 福州市 / 平潭县",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "福州·连江": {
+  "lon": 119.534955,
+  "lat": 26.201055,
+  "province": "福建省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L10463",
+  "male": [
+   119.506992,
+   26.201055
+  ],
+  "female": [
+   119.562918,
+   26.201055
+  ],
+  "sourceCenter": [
+   119.534955,
+   26.201055
+  ],
+  "place": "福建省 / 福州市 / 连江县",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "秦皇岛": {
+  "lon": 119.514223,
+  "lat": 39.886997,
+  "province": "河北省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L664",
+  "male": [
+   119.504119,
+   39.863135
+  ],
+  "female": [
+   119.524327,
+   39.910859
+  ],
+  "sourceCenter": [
+   119.514223,
+   39.886997
+  ],
+  "place": "河北省 / 秦皇岛市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "粤语区": {
+  "lon": 113.213654,
+  "lat": 23.109788,
+  "province": "广东省",
+  "representative": false,
+  "displayNote": "采用广州荔湾区作为广府粤语示意点。粤语使用区域还包含广东其他地区、广西、港澳等。仅作方言范围示意，来源未指明具体录音地点。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L17664",
+  "male": [
+   113.138996,
+   23.109788
+  ],
+  "female": [
+   113.288312,
+   23.109788
+  ],
+  "sourceCenter": [
+   113.213654,
+   23.109788
+  ],
+  "place": "广东省 / 广州市 / 荔湾区",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "紫金县": {
+  "lon": 115.178929,
+  "lat": 23.638098,
+  "province": "广东省",
+  "representative": false,
+  "displayNote": "原档明确地区，地图按行政中心标示。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L18635",
+  "male": [
+   115.13088,
+   23.638098
+  ],
+  "female": [
+   115.226978,
+   23.638098
+  ],
+  "sourceCenter": [
+   115.178929,
+   23.638098
+  ],
+  "place": "广东省 / 河源市 / 紫金县",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "绍兴": {
+  "lon": 120.578801,
+  "lat": 30.054183,
+  "province": "浙江省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L8808",
+  "male": [
+   120.499468,
+   30.054183
+  ],
+  "female": [
+   120.658134,
+   30.054183
+  ],
+  "sourceCenter": [
+   120.578801,
+   30.054183
+  ],
+  "place": "浙江省 / 绍兴市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "绍兴·柯桥": {
+  "lon": 120.491181,
+  "lat": 30.085471,
+  "province": "浙江省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L8822",
+  "male": [
+   120.44031,
+   30.085471
+  ],
+  "female": [
+   120.542052,
+   30.085471
+  ],
+  "sourceCenter": [
+   120.491181,
+   30.085471
+  ],
+  "place": "浙江省 / 绍兴市 / 柯桥区",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "翁源县": {
+  "lon": 114.124775,
+  "lat": 24.353248,
+  "province": "广东省",
+  "representative": false,
+  "displayNote": "原档明确地区，地图按行政中心标示。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L17819",
+  "male": [
+   114.076459,
+   24.353248
+  ],
+  "female": [
+   114.173091,
+   24.353248
+  ],
+  "sourceCenter": [
+   114.124775,
+   24.353248
+  ],
+  "place": "广东省 / 韶关市 / 翁源县",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "聊城": {
+  "lon": 115.979576,
+  "lat": 36.455787,
+  "province": "山东省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L13444",
+  "male": [
+   115.894203,
+   36.455787
+  ],
+  "female": [
+   116.064949,
+   36.455787
+  ],
+  "sourceCenter": [
+   115.979576,
+   36.455787
+  ],
+  "place": "山东省 / 聊城市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "肇庆": {
+  "lon": 112.459976,
+  "lat": 23.050354,
+  "province": "广东省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L18352",
+  "male": [
+   112.385351,
+   23.050354
+  ],
+  "female": [
+   112.534601,
+   23.050354
+  ],
+  "sourceCenter": [
+   112.459976,
+   23.050354
+  ],
+  "place": "广东省 / 肇庆市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "自贡": {
+  "lon": 104.776611,
+  "lat": 29.342096,
+  "province": "四川省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L20953",
+  "male": [
+   104.697838,
+   29.342096
+  ],
+  "female": [
+   104.855384,
+   29.342096
+  ],
+  "sourceCenter": [
+   104.776611,
+   29.342096
+  ],
+  "place": "四川省 / 自贡市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "舟山": {
+  "lon": 122.209935,
+  "lat": 29.996023,
+  "province": "浙江省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。 原驻地紧靠底图边界，脚底就近留出岸线显示余量。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L9030",
+  "male": [
+   122.187618,
+   30.005036
+  ],
+  "female": [
+   122.232252,
+   29.98701
+  ],
+  "sourceCenter": [
+   122.203229,
+   29.987975
+  ],
+  "place": "浙江省 / 舟山市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "芜湖": {
+  "lon": 118.427674,
+  "lat": 31.354459,
+  "province": "安徽省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L9364",
+  "male": [
+   118.347264,
+   31.354459
+  ],
+  "female": [
+   118.508084,
+   31.354459
+  ],
+  "sourceCenter": [
+   118.427674,
+   31.354459
+  ],
+  "place": "安徽省 / 芜湖市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "苏州": {
+  "lon": 120.581112,
+  "lat": 31.301939,
+  "province": "江苏省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L7671",
+  "male": [
+   120.500747,
+   31.301939
+  ],
+  "female": [
+   120.661477,
+   31.301939
+  ],
+  "sourceCenter": [
+   120.581112,
+   31.301939
+  ],
+  "place": "江苏省 / 苏州市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "苏州·北桥": {
+  "lon": 120.602647,
+  "lat": 31.5086,
+  "province": "江苏省",
+  "representative": false,
+  "displayNote": "高德公开地名点按完整市、区县和乡镇名称匹配。",
+  "source": "https://www.amap.com/place/B0FFFCXD92",
+  "male": [
+   120.573218,
+   31.5086
+  ],
+  "female": [
+   120.632076,
+   31.5086
+  ],
+  "sourceCenter": [
+   120.602647,
+   31.5086
+  ],
+  "place": "苏州市相城区北桥街道",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "苏州·常熟": {
+  "lon": 120.748116,
+  "lat": 31.657952,
+  "province": "江苏省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L7721",
+  "male": [
+   120.696404,
+   31.657952
+  ],
+  "female": [
+   120.799828,
+   31.657952
+  ],
+  "sourceCenter": [
+   120.748116,
+   31.657952
+  ],
+  "place": "江苏省 / 苏州市 / 常熟市",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "苏州·昆山": {
+  "lon": 120.976483,
+  "lat": 31.387512,
+  "province": "江苏省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L7739",
+  "male": [
+   120.92492,
+   31.387512
+  ],
+  "female": [
+   121.028046,
+   31.387512
+  ],
+  "sourceCenter": [
+   120.976483,
+   31.387512
+  ],
+  "place": "江苏省 / 苏州市 / 昆山市",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "苏州·西山": {
+  "lon": 120.305906,
+  "lat": 31.132666,
+  "province": "江苏省",
+  "representative": false,
+  "displayNote": "高德公开地名点按完整市、区县和乡镇名称匹配。",
+  "source": "https://www.amap.com/place/B0200171E4",
+  "male": [
+   120.297113,
+   31.132666
+  ],
+  "female": [
+   120.314699,
+   31.132666
+  ],
+  "sourceCenter": [
+   120.305906,
+   31.132666
+  ],
+  "place": "苏州市吴中区金庭镇（原西山镇）",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "苗栗·头份": {
+  "lon": 120.926535,
+  "lat": 24.669238,
+  "province": "台湾省",
+  "representative": false,
+  "displayNote": "坐标与方言点取自原站地点／语言地图。 原驻地紧靠底图边界，脚底就近留出岸线显示余量。",
+  "source": "https://phonemica.net/x/5437485d2bd553180882abda/0",
+  "male": [
+   120.898925,
+   24.669238
+  ],
+  "female": [
+   120.954145,
+   24.669238
+  ],
+  "sourceCenter": [
+   120.9265347,
+   24.6692385
+  ],
+  "place": "台灣 · 苗栗縣 · 頭份鎮",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "茂名": {
+  "lon": 110.921029,
+  "lat": 21.665509,
+  "province": "广东省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L18296",
+  "male": [
+   110.894032,
+   21.665509
+  ],
+  "female": [
+   110.948026,
+   21.665509
+  ],
+  "sourceCenter": [
+   110.921029,
+   21.665509
+  ],
+  "place": "广东省 / 茂名市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "荆州": {
+  "lon": 112.235717,
+  "lat": 30.338836,
+  "province": "湖北省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L15979",
+  "male": [
+   112.156154,
+   30.338836
+  ],
+  "female": [
+   112.31528,
+   30.338836
+  ],
+  "sourceCenter": [
+   112.235717,
+   30.338836
+  ],
+  "place": "湖北省 / 荆州市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "荆州·监利": {
+  "lon": 112.8991,
+  "lat": 29.842982,
+  "province": "湖北省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L16047",
+  "male": [
+   112.848353,
+   29.842982
+  ],
+  "female": [
+   112.949847,
+   29.842982
+  ],
+  "sourceCenter": [
+   112.8991,
+   29.842982
+  ],
+  "place": "湖北省 / 荆州市 / 监利市",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "荆州·石首": {
+  "lon": 112.419535,
+  "lat": 29.723355,
+  "province": "湖北省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L16020",
+  "male": [
+   112.368849,
+   29.723355
+  ],
+  "female": [
+   112.470221,
+   29.723355
+  ],
+  "sourceCenter": [
+   112.419535,
+   29.723355
+  ],
+  "place": "湖北省 / 荆州市 / 石首市",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "荆门": {
+  "lon": 112.193168,
+  "lat": 31.037648,
+  "province": "湖北省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L15849",
+  "male": [
+   112.113027,
+   31.037648
+  ],
+  "female": [
+   112.273309,
+   31.037648
+  ],
+  "sourceCenter": [
+   112.193168,
+   31.037648
+  ],
+  "place": "湖北省 / 荆门市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "莆田": {
+  "lon": 119.002944,
+  "lat": 25.456999,
+  "province": "福建省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L10588",
+  "male": [
+   118.975156,
+   25.456999
+  ],
+  "female": [
+   119.030732,
+   25.456999
+  ],
+  "sourceCenter": [
+   119.002944,
+   25.456999
+  ],
+  "place": "福建省 / 莆田市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "菏泽": {
+  "lon": 115.473774,
+  "lat": 35.234685,
+  "province": "山东省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L13601",
+  "male": [
+   115.389705,
+   35.234685
+  ],
+  "female": [
+   115.557843,
+   35.234685
+  ],
+  "sourceCenter": [
+   115.473774,
+   35.234685
+  ],
+  "place": "山东省 / 菏泽市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "萍乡": {
+  "lon": 113.881901,
+  "lat": 27.662169,
+  "province": "江西省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L11400",
+  "male": [
+   113.804373,
+   27.662169
+  ],
+  "female": [
+   113.959429,
+   27.662169
+  ],
+  "sourceCenter": [
+   113.881901,
+   27.662169
+  ],
+  "place": "江西省 / 萍乡市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "蚌埠": {
+  "lon": 117.382725,
+  "lat": 32.918529,
+  "province": "安徽省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L9438",
+  "male": [
+   117.300925,
+   32.918529
+  ],
+  "female": [
+   117.464525,
+   32.918529
+  ],
+  "sourceCenter": [
+   117.382725,
+   32.918529
+  ],
+  "place": "安徽省 / 蚌埠市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "衡阳": {
+  "lon": 112.566774,
+  "lat": 26.897794,
+  "province": "湖南省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L16636",
+  "male": [
+   112.489777,
+   26.897794
+  ],
+  "female": [
+   112.643771,
+   26.897794
+  ],
+  "sourceCenter": [
+   112.566774,
+   26.897794
+  ],
+  "place": "湖南省 / 衡阳市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "衢州": {
+  "lon": 118.854504,
+  "lat": 28.973304,
+  "province": "浙江省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L8965",
+  "male": [
+   118.776014,
+   28.973304
+  ],
+  "female": [
+   118.932994,
+   28.973304
+  ],
+  "sourceCenter": [
+   118.854504,
+   28.973304
+  ],
+  "place": "浙江省 / 衢州市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "襄阳": {
+  "lon": 112.115654,
+  "lat": 32.012113,
+  "province": "湖北省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L15719",
+  "male": [
+   112.034673,
+   32.012113
+  ],
+  "female": [
+   112.196635,
+   32.012113
+  ],
+  "sourceCenter": [
+   112.115654,
+   32.012113
+  ],
+  "place": "湖北省 / 襄阳市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "西宁": {
+  "lon": 101.756292,
+  "lat": 36.676061,
+  "province": "青海省",
+  "representative": true,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L27676",
+  "male": [
+   101.670675,
+   36.676061
+  ],
+  "female": [
+   101.841909,
+   36.676061
+  ],
+  "sourceCenter": [
+   101.756292,
+   36.676061
+  ],
+  "place": "青海省 / 西宁市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "西安": {
+  "lon": 108.935001,
+  "lat": 34.344769,
+  "province": "陕西省",
+  "representative": true,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L25655",
+  "male": [
+   108.851835,
+   34.344769
+  ],
+  "female": [
+   109.018167,
+   34.344769
+  ],
+  "sourceCenter": [
+   108.935001,
+   34.344769
+  ],
+  "place": "陕西省 / 西安市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "许昌": {
+  "lon": 113.846114,
+  "lat": 34.038867,
+  "province": "河南省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L14586",
+  "male": [
+   113.763249,
+   34.038867
+  ],
+  "female": [
+   113.928979,
+   34.038867
+  ],
+  "sourceCenter": [
+   113.846114,
+   34.038867
+  ],
+  "place": "河南省 / 许昌市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "贵港": {
+  "lon": 109.594712,
+  "lat": 23.11472,
+  "province": "广西壮族自治区",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L19594",
+  "male": [
+   109.520051,
+   23.11472
+  ],
+  "female": [
+   109.669373,
+   23.11472
+  ],
+  "sourceCenter": [
+   109.594712,
+   23.11472
+  ],
+  "place": "广西壮族自治区 / 贵港市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "贵阳": {
+  "lon": 106.624642,
+  "lat": 26.65037,
+  "province": "贵州省",
+  "representative": true,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L22651",
+  "male": [
+   106.547813,
+   26.65037
+  ],
+  "female": [
+   106.701471,
+   26.65037
+  ],
+  "sourceCenter": [
+   106.624642,
+   26.65037
+  ],
+  "place": "贵州省 / 贵阳市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "贺州": {
+  "lon": 111.562096,
+  "lat": 24.407212,
+  "province": "广西壮族自治区",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L19843",
+  "male": [
+   111.48669,
+   24.407212
+  ],
+  "female": [
+   111.637502,
+   24.407212
+  ],
+  "sourceCenter": [
+   111.562096,
+   24.407212
+  ],
+  "place": "广西壮族自治区 / 贺州市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "资阳": {
+  "lon": 104.624867,
+  "lat": 30.132086,
+  "province": "四川省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L22137",
+  "male": [
+   104.545471,
+   30.132086
+  ],
+  "female": [
+   104.704263,
+   30.132086
+  ],
+  "sourceCenter": [
+   104.624867,
+   30.132086
+  ],
+  "place": "四川省 / 资阳市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "赣州": {
+  "lon": 114.928776,
+  "lat": 25.834331,
+  "province": "江西省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L11651",
+  "male": [
+   114.852484,
+   25.834331
+  ],
+  "female": [
+   115.005068,
+   25.834331
+  ],
+  "sourceCenter": [
+   114.928776,
+   25.834331
+  ],
+  "place": "江西省 / 赣州市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "赤峰": {
+  "lon": 118.881437,
+  "lat": 42.254936,
+  "province": "内蒙古自治区",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L3360",
+  "male": [
+   118.788664,
+   42.254936
+  ],
+  "female": [
+   118.97421,
+   42.254936
+  ],
+  "sourceCenter": [
+   118.881437,
+   42.254936
+  ],
+  "place": "内蒙古自治区 / 赤峰市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "达州": {
+  "lon": 107.463111,
+  "lat": 31.211411,
+  "province": "四川省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L21924",
+  "male": [
+   107.382823,
+   31.211411
+  ],
+  "female": [
+   107.543399,
+   31.211411
+  ],
+  "sourceCenter": [
+   107.463111,
+   31.211411
+  ],
+  "place": "四川省 / 达州市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "运城": {
+  "lon": 111.001265,
+  "lat": 35.027424,
+  "province": "山西省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L2570",
+  "male": [
+   110.91741,
+   35.027424
+  ],
+  "female": [
+   111.08512,
+   35.027424
+  ],
+  "sourceCenter": [
+   111.001265,
+   35.027424
+  ],
+  "place": "山西省 / 运城市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "连城·北团": {
+  "lon": 116.723,
+  "lat": 25.798,
+  "province": "福建省",
+  "representative": false,
+  "displayNote": "坐标与方言点取自原站地点／语言地图。",
+  "source": "https://phonemica.net/x/543746312bd553930782aae3/0",
+  "male": [
+   116.695133,
+   25.798
+  ],
+  "female": [
+   116.750867,
+   25.798
+  ],
+  "sourceCenter": [
+   116.723,
+   25.798
+  ],
+  "place": "福建省 · 龙岩市 · 连城县 · 北团镇",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "通化": {
+  "lon": 125.934072,
+  "lat": 41.726156,
+  "province": "吉林省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L5578",
+  "male": [
+   125.842066,
+   41.726156
+  ],
+  "female": [
+   126.026078,
+   41.726156
+  ],
+  "sourceCenter": [
+   125.934072,
+   41.726156
+  ],
+  "place": "吉林省 / 通化市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "遂宁": {
+  "lon": 105.589193,
+  "lat": 30.535473,
+  "province": "四川省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L21379",
+  "male": [
+   105.50947,
+   30.535473
+  ],
+  "female": [
+   105.668916,
+   30.535473
+  ],
+  "sourceCenter": [
+   105.589193,
+   30.535473
+  ],
+  "place": "四川省 / 遂宁市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "遵义": {
+  "lon": 107.027742,
+  "lat": 27.725209,
+  "province": "贵州省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L22799",
+  "male": [
+   106.950169,
+   27.725209
+  ],
+  "female": [
+   107.105315,
+   27.725209
+  ],
+  "sourceCenter": [
+   107.027742,
+   27.725209
+  ],
+  "place": "贵州省 / 遵义市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "邢台": {
+  "lon": 114.491462,
+  "lat": 37.059717,
+  "province": "河北省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L911",
+  "male": [
+   114.405414,
+   37.059717
+  ],
+  "female": [
+   114.57751,
+   37.059717
+  ],
+  "sourceCenter": [
+   114.491462,
+   37.059717
+  ],
+  "place": "河北省 / 邢台市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "邯郸": {
+  "lon": 114.533404,
+  "lat": 36.625756,
+  "province": "河北省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L738",
+  "male": [
+   114.447843,
+   36.625756
+  ],
+  "female": [
+   114.618965,
+   36.625756
+  ],
+  "sourceCenter": [
+   114.533404,
+   36.625756
+  ],
+  "place": "河北省 / 邯郸市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "邵阳": {
+  "lon": 111.462278,
+  "lat": 27.242758,
+  "province": "湖南省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L16755",
+  "male": [
+   111.385044,
+   27.242758
+  ],
+  "female": [
+   111.539512,
+   27.242758
+  ],
+  "sourceCenter": [
+   111.462278,
+   27.242758
+  ],
+  "place": "湖南省 / 邵阳市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "郑州": {
+  "lon": 113.619309,
+  "lat": 34.747491,
+  "province": "河南省",
+  "representative": true,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L13704",
+  "male": [
+   113.535739,
+   34.747491
+  ],
+  "female": [
+   113.702879,
+   34.747491
+  ],
+  "sourceCenter": [
+   113.619309,
+   34.747491
+  ],
+  "place": "河南省 / 郑州市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "郑州·荥阳": {
+  "lon": 113.376854,
+  "lat": 34.787404,
+  "province": "河南省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L13781",
+  "male": [
+   113.323258,
+   34.787404
+  ],
+  "female": [
+   113.43045,
+   34.787404
+  ],
+  "sourceCenter": [
+   113.376854,
+   34.787404
+  ],
+  "place": "河南省 / 郑州市 / 荥阳市",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "郴州": {
+  "lon": 113.010026,
+  "lat": 25.773091,
+  "province": "湖南省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L17170",
+  "male": [
+   112.933774,
+   25.773091
+  ],
+  "female": [
+   113.086278,
+   25.773091
+  ],
+  "sourceCenter": [
+   113.010026,
+   25.773091
+  ],
+  "place": "湖南省 / 郴州市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "重庆": {
+  "lon": 106.548063,
+  "lat": 29.565521,
+  "province": "重庆市",
+  "representative": true,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L20412",
+  "male": [
+   106.469117,
+   29.565521
+  ],
+  "female": [
+   106.627009,
+   29.565521
+  ],
+  "sourceCenter": [
+   106.548063,
+   29.565521
+  ],
+  "place": "重庆市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "重庆·云阳": {
+  "lon": 108.69312,
+  "lat": 30.933054,
+  "province": "重庆市",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L20679",
+  "male": [
+   108.641804,
+   30.933054
+  ],
+  "female": [
+   108.744436,
+   30.933054
+  ],
+  "sourceCenter": [
+   108.69312,
+   30.933054
+  ],
+  "place": "重庆市 / 云阳县",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "重庆·奉节": {
+  "lon": 109.395992,
+  "lat": 31.02063,
+  "province": "重庆市",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L20688",
+  "male": [
+   109.344629,
+   31.02063
+  ],
+  "female": [
+   109.447355,
+   31.02063
+  ],
+  "sourceCenter": [
+   109.395992,
+   31.02063
+  ],
+  "place": "重庆市 / 奉节县",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "金华": {
+  "lon": 119.642566,
+  "lat": 29.082177,
+  "province": "浙江省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L8873",
+  "male": [
+   119.563993,
+   29.082177
+  ],
+  "female": [
+   119.721139,
+   29.082177
+  ],
+  "sourceCenter": [
+   119.642566,
+   29.082177
+  ],
+  "place": "浙江省 / 金华市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "金华·东阳": {
+  "lon": 120.237381,
+  "lat": 29.292824,
+  "province": "浙江省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L8941",
+  "male": [
+   120.18691,
+   29.292824
+  ],
+  "female": [
+   120.287852,
+   29.292824
+  ],
+  "sourceCenter": [
+   120.237381,
+   29.292824
+  ],
+  "place": "浙江省 / 金华市 / 东阳市",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "金华·义乌": {
+  "lon": 120.070944,
+  "lat": 29.308787,
+  "province": "浙江省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L8932",
+  "male": [
+   120.020465,
+   29.308787
+  ],
+  "female": [
+   120.121423,
+   29.308787
+  ],
+  "sourceCenter": [
+   120.070944,
+   29.308787
+  ],
+  "place": "浙江省 / 金华市 / 义乌市",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "金华·兰溪": {
+  "lon": 119.455295,
+  "lat": 29.211672,
+  "province": "浙江省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L8923",
+  "male": [
+   119.404864,
+   29.211672
+  ],
+  "female": [
+   119.505726,
+   29.211672
+  ],
+  "sourceCenter": [
+   119.455295,
+   29.211672
+  ],
+  "place": "浙江省 / 金华市 / 兰溪市",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "金昌": {
+  "lon": 102.185978,
+  "lat": 38.521027,
+  "province": "甘肃省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L26831",
+  "male": [
+   102.098211,
+   38.521027
+  ],
+  "female": [
+   102.273745,
+   38.521027
+  ],
+  "sourceCenter": [
+   102.185978,
+   38.521027
+  ],
+  "place": "甘肃省 / 金昌市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "钦州": {
+  "lon": 108.650606,
+  "lat": 21.983787,
+  "province": "广西壮族自治区",
+  "representative": false,
+  "displayNote": "采用已核对行政区编码的市县驻地作为地区代表点。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L19547",
+  "male": [
+   108.623549,
+   21.983787
+  ],
+  "female": [
+   108.677663,
+   21.983787
+  ],
+  "sourceCenter": [
+   108.650606,
+   21.983787
+  ],
+  "place": "广西壮族自治区 / 钦州市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "钦州·浦北龙门": {
+  "lon": 109.464417,
+  "lat": 22.183618,
+  "province": "广西壮族自治区",
+  "representative": false,
+  "displayNote": "按完整省、市、县区和镇名，定位到乡镇驻地。 原驻地紧靠底图边界，脚底就近留出岸线显示余量。",
+  "source": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=%E5%B9%BF%E8%A5%BF%E5%A3%AE%E6%97%8F%E8%87%AA%E6%B2%BB%E5%8C%BA%E9%92%A6%E5%B7%9E%E5%B8%82%E6%B5%A6%E5%8C%97%E5%8E%BF%E9%BE%99%E9%97%A8%E9%95%87&sourceCountry=CHN&outFields=Match_addr%2CAddr_type&outSR=4326&maxLocations=3&f=json",
+  "male": [
+   109.437322,
+   22.183618
+  ],
+  "female": [
+   109.491512,
+   22.183618
+  ],
+  "sourceCenter": [
+   109.464417,
+   22.183618001
+  ],
+  "place": "广西壮族自治区钦州市浦北县龙门镇",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "铜仁": {
+  "lon": 109.184942,
+  "lat": 27.734819,
+  "province": "贵州省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L23084",
+  "male": [
+   109.107362,
+   27.734819
+  ],
+  "female": [
+   109.262522,
+   27.734819
+  ],
+  "sourceCenter": [
+   109.184942,
+   27.734819
+  ],
+  "place": "贵州省 / 铜仁市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "铜川": {
+  "lon": 108.940413,
+  "lat": 34.898225,
+  "province": "陕西省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L25783",
+  "male": [
+   108.85669,
+   34.898225
+  ],
+  "female": [
+   109.024136,
+   34.898225
+  ],
+  "sourceCenter": [
+   108.940413,
+   34.898225
+  ],
+  "place": "陕西省 / 铜川市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "铜陵": {
+  "lon": 117.805943,
+  "lat": 30.947496,
+  "province": "安徽省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L9698",
+  "male": [
+   117.725878,
+   30.947496
+  ],
+  "female": [
+   117.886008,
+   30.947496
+  ],
+  "sourceCenter": [
+   117.805943,
+   30.947496
+  ],
+  "place": "安徽省 / 铜陵市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "银川": {
+  "lon": 106.226575,
+  "lat": 38.48732,
+  "province": "宁夏回族自治区",
+  "representative": true,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L28171",
+  "male": [
+   106.138849,
+   38.48732
+  ],
+  "female": [
+   106.314301,
+   38.48732
+  ],
+  "sourceCenter": [
+   106.226575,
+   38.48732
+  ],
+  "place": "宁夏回族自治区 / 银川市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "锦州": {
+  "lon": 121.12121,
+  "lat": 41.09406,
+  "province": "辽宁省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L4715",
+  "male": [
+   121.087918,
+   41.09406
+  ],
+  "female": [
+   121.154502,
+   41.09406
+  ],
+  "sourceCenter": [
+   121.12121,
+   41.09406
+  ],
+  "place": "辽宁省 / 锦州市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "锦州·黑山": {
+  "lon": 122.121094,
+  "lat": 41.651164,
+  "province": "辽宁省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L4747",
+  "male": [
+   122.087516,
+   41.651164
+  ],
+  "female": [
+   122.154672,
+   41.651164
+  ],
+  "sourceCenter": [
+   122.121094,
+   41.651164
+  ],
+  "place": "辽宁省 / 锦州市 / 黑山县",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "镇江": {
+  "lon": 119.418987,
+  "lat": 32.190014,
+  "province": "江苏省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L8133",
+  "male": [
+   119.337848,
+   32.190014
+  ],
+  "female": [
+   119.500126,
+   32.190014
+  ],
+  "sourceCenter": [
+   119.418987,
+   32.190014
+  ],
+  "place": "江苏省 / 镇江市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "长春": {
+  "lon": 125.317154,
+  "lat": 43.814555,
+  "province": "吉林省",
+  "representative": true,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L5273",
+  "male": [
+   125.221993,
+   43.814555
+  ],
+  "female": [
+   125.412315,
+   43.814555
+  ],
+  "sourceCenter": [
+   125.317154,
+   43.814555
+  ],
+  "place": "吉林省 / 长春市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "长沙": {
+  "lon": 112.933443,
+  "lat": 28.23182,
+  "province": "湖南省",
+  "representative": true,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L16396",
+  "male": [
+   112.855505,
+   28.23182
+  ],
+  "female": [
+   113.011381,
+   28.23182
+  ],
+  "sourceCenter": [
+   112.933443,
+   28.23182
+  ],
+  "place": "湖南省 / 长沙市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "长治": {
+  "lon": 113.110726,
+  "lat": 36.194972,
+  "province": "山西省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L2211",
+  "male": [
+   113.025638,
+   36.194972
+  ],
+  "female": [
+   113.195814,
+   36.194972
+  ],
+  "sourceCenter": [
+   113.110726,
+   36.194972
+  ],
+  "place": "山西省 / 长治市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "门源": {
+  "lon": 101.609742,
+  "lat": 37.388346,
+  "province": "青海省",
+  "representative": false,
+  "displayNote": "采用已核对行政区编码的市县驻地作为地区代表点。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L27820",
+  "male": [
+   101.554342,
+   37.388346
+  ],
+  "female": [
+   101.665142,
+   37.388346
+  ],
+  "sourceCenter": [
+   101.609742,
+   37.388346
+  ],
+  "place": "青海省 / 海北藏族自治州 / 门源回族自治县",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "阜阳": {
+  "lon": 115.808868,
+  "lat": 32.893019,
+  "province": "安徽省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L10003",
+  "male": [
+   115.727091,
+   32.893019
+  ],
+  "female": [
+   115.890645,
+   32.893019
+  ],
+  "sourceCenter": [
+   115.808868,
+   32.893019
+  ],
+  "place": "安徽省 / 阜阳市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "防城港": {
+  "lon": 108.350681,
+  "lat": 21.689225,
+  "province": "广西壮族自治区",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L19500",
+  "male": [
+   108.32368,
+   21.689225
+  ],
+  "female": [
+   108.377682,
+   21.689225
+  ],
+  "sourceCenter": [
+   108.350681,
+   21.689225
+  ],
+  "place": "广西壮族自治区 / 防城港市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "阳江": {
+  "lon": 111.978366,
+  "lat": 21.859596,
+  "province": "广东省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L18686",
+  "male": [
+   111.951332,
+   21.859596
+  ],
+  "female": [
+   112.0054,
+   21.859596
+  ],
+  "sourceCenter": [
+   111.978366,
+   21.859596
+  ],
+  "place": "广东省 / 阳江市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "阳泉": {
+  "lon": 113.574014,
+  "lat": 37.856585,
+  "province": "山西省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L2155",
+  "male": [
+   113.487044,
+   37.856585
+  ],
+  "female": [
+   113.660984,
+   37.856585
+  ],
+  "sourceCenter": [
+   113.574014,
+   37.856585
+  ],
+  "place": "山西省 / 阳泉市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "陕西·陕北": {
+  "lon": 109.489269,
+  "lat": 36.649974,
+  "province": "陕西省",
+  "representative": false,
+  "displayNote": "采用延安市代表陕北文化地理范围，亦涉及榆林。仅作方言范围示意，来源未指明具体录音地点。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L26196",
+  "male": [
+   109.403681,
+   36.649974
+  ],
+  "female": [
+   109.574857,
+   36.649974
+  ],
+  "sourceCenter": [
+   109.489269,
+   36.649974
+  ],
+  "place": "陕西省 / 延安市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "隆林·长发": {
+  "lon": 105.306493,
+  "lat": 24.605869,
+  "province": "广西壮族自治区",
+  "representative": false,
+  "displayNote": "采录者提供的地理坐标。现场发音示范，原档依英语释义分段。",
+  "source": "https://sites.google.com/site/msealangs/audio-recordings/geo-coordinates",
+  "male": [
+   105.278897,
+   24.605869
+  ],
+  "female": [
+   105.334089,
+   24.605869
+  ],
+  "sourceCenter": [
+   105.306493,
+   24.605869
+  ],
+  "place": "广西 · 隆林各族自治县长发乡集镇（采录时地名）",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "雅安": {
+  "lon": 103.039568,
+  "lat": 30.012586,
+  "province": "四川省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L21998",
+  "male": [
+   102.960268,
+   30.012586
+  ],
+  "female": [
+   103.118868,
+   30.012586
+  ],
+  "sourceCenter": [
+   103.039568,
+   30.012586
+  ],
+  "place": "四川省 / 雅安市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "青岛": {
+  "lon": 120.383646,
+  "lat": 36.075282,
+  "province": "山东省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。 原驻地紧靠底图边界，脚底就近留出岸线显示余量。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L12412",
+  "male": [
+   120.374333,
+   36.075282
+  ],
+  "female": [
+   120.392959,
+   36.075282
+  ],
+  "sourceCenter": [
+   120.377534,
+   36.066666
+  ],
+  "place": "山东省 / 青岛市",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ },
+ "鞍山": {
+  "lon": 122.98871,
+  "lat": 41.106338,
+  "province": "辽宁省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L4437",
+  "male": [
+   122.897578,
+   41.106338
+  ],
+  "female": [
+   123.079842,
+   41.106338
+  ],
+  "sourceCenter": [
+   122.98871,
+   41.106338
+  ],
+  "place": "辽宁省 / 鞍山市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "韶关": {
+  "lon": 113.592131,
+  "lat": 24.814037,
+  "province": "广东省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L17769",
+  "male": [
+   113.51648,
+   24.814037
+  ],
+  "female": [
+   113.667782,
+   24.814037
+  ],
+  "sourceCenter": [
+   113.592131,
+   24.814037
+  ],
+  "place": "广东省 / 韶关市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "香港": {
+  "lon": 114.16537,
+  "lat": 22.28046,
+  "province": "香港特别行政区",
+  "representative": true,
+  "displayNote": "香港政府地址查询服务返回政府总部建筑的WGS84位置。",
+  "source": "https://www.als.gov.hk/lookup?q=%E9%A6%99%E6%B8%AF%E6%B7%BB%E7%BE%8E%E9%81%932%E8%99%9F%E6%94%BF%E5%BA%9C%E7%B8%BD%E9%83%A8",
+  "male": [
+   114.155381,
+   22.28046
+  ],
+  "female": [
+   114.175359,
+   22.28046
+  ],
+  "sourceCenter": [
+   114.16537,
+   22.28046
+  ],
+  "place": "香港中西区添马添美道2号政府总部",
+  "maxFootKm": 1.05,
+  "boundaryBufferDegrees": 0.019
+ },
+ "驻马店": {
+  "lon": 114.01612,
+  "lat": 33.015865,
+  "province": "河南省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L15194",
+  "male": [
+   113.934229,
+   33.015865
+  ],
+  "female": [
+   114.098011,
+   33.015865
+  ],
+  "sourceCenter": [
+   114.01612,
+   33.015865
+  ],
+  "place": "河南省 / 驻马店市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "鹤壁": {
+  "lon": 114.291383,
+  "lat": 35.748406,
+  "province": "河南省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L14245",
+  "male": [
+   114.206775,
+   35.748406
+  ],
+  "female": [
+   114.375991,
+   35.748406
+  ],
+  "sourceCenter": [
+   114.291383,
+   35.748406
+  ],
+  "place": "河南省 / 鹤壁市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "鹰潭": {
+  "lon": 117.034353,
+  "lat": 28.275295,
+  "province": "江西省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L11613",
+  "male": [
+   116.956383,
+   28.275295
+  ],
+  "female": [
+   117.112323,
+   28.275295
+  ],
+  "sourceCenter": [
+   117.034353,
+   28.275295
+  ],
+  "place": "江西省 / 鹰潭市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "黄冈": {
+  "lon": 114.867356,
+  "lat": 30.456381,
+  "province": "湖北省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L16062",
+  "male": [
+   114.787697,
+   30.456381
+  ],
+  "female": [
+   114.947015,
+   30.456381
+  ],
+  "sourceCenter": [
+   114.867356,
+   30.456381
+  ],
+  "place": "湖北省 / 黄冈市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "黄山": {
+  "lon": 118.332447,
+  "lat": 29.717294,
+  "province": "安徽省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L9846",
+  "male": [
+   118.253382,
+   29.717294
+  ],
+  "female": [
+   118.411512,
+   29.717294
+  ],
+  "sourceCenter": [
+   118.332447,
+   29.717294
+  ],
+  "place": "安徽省 / 黄山市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "黄山·黟县": {
+  "lon": 117.933052,
+  "lat": 29.927429,
+  "province": "安徽省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L9896",
+  "male": [
+   117.882262,
+   29.927429
+  ],
+  "female": [
+   117.983842,
+   29.927429
+  ],
+  "sourceCenter": [
+   117.933052,
+   29.927429
+  ],
+  "place": "安徽省 / 黄山市 / 黟县",
+  "maxFootKm": 5,
+  "boundaryBufferDegrees": 0.019
+ },
+ "黄石": {
+  "lon": 115.033626,
+  "lat": 30.203517,
+  "province": "湖北省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L15443",
+  "male": [
+   114.954173,
+   30.203517
+  ],
+  "female": [
+   115.113079,
+   30.203517
+  ],
+  "sourceCenter": [
+   115.033626,
+   30.203517
+  ],
+  "place": "湖北省 / 黄石市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "黔南布依族苗族自治州": {
+  "lon": 107.518127,
+  "lat": 26.256565,
+  "province": "贵州省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L23423",
+  "male": [
+   107.44156,
+   26.256565
+  ],
+  "female": [
+   107.594694,
+   26.256565
+  ],
+  "sourceCenter": [
+   107.518127,
+   26.256565
+  ],
+  "place": "贵州省 / 黔南布依族苗族自治州",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "齐齐哈尔": {
+  "lon": 123.911647,
+  "lat": 47.352857,
+  "province": "黑龙江省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L6096",
+  "male": [
+   123.810291,
+   47.352857
+  ],
+  "female": [
+   124.013003,
+   47.352857
+  ],
+  "sourceCenter": [
+   123.911647,
+   47.352857
+  ],
+  "place": "黑龙江省 / 齐齐哈尔市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "龙岩": {
+  "lon": 117.012505,
+  "lat": 25.078656,
+  "province": "福建省",
+  "representative": false,
+  "displayNote": "采用高德行政区划中心（通常取驻地），用于区域地图标注。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L11084",
+  "male": [
+   116.936691,
+   25.078656
+  ],
+  "female": [
+   117.088319,
+   25.078656
+  ],
+  "sourceCenter": [
+   117.012505,
+   25.078656
+  ],
+  "place": "福建省 / 龙岩市",
+  "maxFootKm": 7.8,
+  "boundaryBufferDegrees": 0.019
+ },
+ "龙岩·长汀": {
+  "lon": 116.352743,
+  "lat": 25.836402,
+  "province": "福建省",
+  "representative": false,
+  "displayNote": "原档明确地区，地图按行政中心标示。",
+  "source": "https://github.com/simonkuang/cn-pcas-geo/blob/dfe5ec2570963bed4c93aadaa56769e78852c271/xzqh_with_amap_coordinates.json#L11107",
+  "male": [
+   116.324867,
+   25.836402
+  ],
+  "female": [
+   116.380619,
+   25.836402
+  ],
+  "sourceCenter": [
+   116.352743,
+   25.836402
+  ],
+  "place": "福建省 / 龙岩市 / 长汀县",
+  "maxFootKm": 2.85,
+  "boundaryBufferDegrees": 0.019
+ }
+}
